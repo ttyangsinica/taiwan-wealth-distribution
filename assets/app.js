@@ -41,12 +41,18 @@ function chart(id, config) {
 
 function initMeta(data) {
   const s = data.summary;
-  if (exists("versionLabel")) exists("versionLabel").textContent = s.version;
-  if (exists("updateLabel")) exists("updateLabel").textContent = s.lastUpdated;
-  if (exists("kpiTop10")) exists("kpiTop10").textContent = formatPct(s.top10LatestShare);
-  if (exists("kpiTop1")) exists("kpiTop1").textContent = formatPct(s.top1LatestShare);
-  if (exists("kpiTop001")) exists("kpiTop001").textContent = formatPct(s.top001LatestShare, 2);
-  if (exists("kpiGini")) exists("kpiGini").textContent = formatNumber(s.latestGini, 3);
+  const targets = {
+    versionLabel: s.version,
+    updateLabel: s.lastUpdated,
+    kpiTop10: formatPct(s.top10LatestShare),
+    kpiTop1: formatPct(s.top1LatestShare),
+    kpiTop001: formatPct(s.top001LatestShare, 2),
+    kpiGini: formatNumber(s.latestGini, 3),
+  };
+  Object.entries(targets).forEach(([id, value]) => {
+    const el = document.getElementById(id);
+    if (el) el.textContent = value;
+  });
 }
 
 function topSeries(data, group) {
