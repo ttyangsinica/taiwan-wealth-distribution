@@ -104,6 +104,12 @@ a {
   border-color: var(--teal);
 }
 
+.nav-links a[aria-current="page"] {
+  color: var(--teal);
+  border-color: var(--teal);
+  font-weight: 800;
+}
+
 .section-band,
 .section-grid,
 .download-band {
@@ -118,6 +124,16 @@ a {
   align-items: center;
   min-height: 620px;
   padding: 58px 0 44px;
+}
+
+.page-hero {
+  padding: 72px 0 44px;
+  border-bottom: 1px solid var(--line);
+}
+
+.page-hero h1 {
+  max-width: 920px;
+  font-size: clamp(2.3rem, 6vw, 4.8rem);
 }
 
 .eyebrow {
@@ -201,6 +217,36 @@ h3 {
   background: var(--line);
 }
 
+.portal-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  padding: 0 0 72px;
+}
+
+.portal-tile {
+  min-height: 260px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--white);
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.portal-tile:hover {
+  border-color: rgba(19, 124, 116, 0.5);
+  transform: translateY(-2px);
+}
+
+.portal-tile h2 {
+  margin-bottom: 10px;
+  font-size: 1.55rem;
+}
+
+.portal-tile p {
+  color: #3e4d5f;
+}
+
 .kpi-strip article {
   min-width: 0;
   background: var(--white);
@@ -268,6 +314,75 @@ h3 {
   gap: 10px;
   justify-self: start;
   align-self: end;
+}
+
+.page-hero .control-row {
+  margin-top: 24px;
+}
+
+.two-chart {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  padding: 56px 0;
+}
+
+.note-band {
+  max-width: 860px;
+  padding: 0 0 64px;
+}
+
+.method-layout {
+  display: grid;
+  grid-template-columns: 340px minmax(0, 1fr);
+  gap: 28px;
+  padding: 56px 0 72px;
+}
+
+.citation-box,
+.method-flow article,
+.table-list article {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--white);
+  padding: 22px;
+  box-shadow: var(--shadow);
+}
+
+.citation-box {
+  align-self: start;
+  position: sticky;
+  top: 90px;
+}
+
+.citation-box a {
+  color: var(--teal);
+  font-weight: 800;
+  word-break: break-word;
+}
+
+.method-flow {
+  display: grid;
+  gap: 16px;
+}
+
+.method-flow article span {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--teal);
+  font-weight: 900;
+}
+
+.method-flow article h2,
+.table-list article h2 {
+  font-size: 1.35rem;
+}
+
+.table-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  padding: 0 0 72px;
 }
 
 label {
@@ -371,6 +486,17 @@ canvas {
 
   .download-actions {
     justify-content: flex-start;
+  }
+
+  .portal-grid,
+  .two-chart,
+  .method-layout,
+  .table-list {
+    grid-template-columns: 1fr;
+  }
+
+  .citation-box {
+    position: static;
   }
 }
 

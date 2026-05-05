@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>財富集中 | 台灣財富分配資料庫</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+  </head>
+  <body data-page="concentration">
+    <header class="site-header">
+      <nav class="nav" aria-label="主要導覽">
+        <a href="index.html" class="brand"><span class="brand-mark">TW</span><span><strong>台灣財富分配資料庫</strong><small>政大台灣研究中心</small></span></a>
+        <div class="nav-links">
+          <a href="concentration.html" aria-current="page">財富集中</a>
+          <a href="composition.html">資產組成</a>
+          <a href="age.html">年齡世代</a>
+          <a href="methods.html">研究方法</a>
+          <a href="data.html">資料下載</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero section-band">
+        <p class="eyebrow">Concentration</p>
+        <h1>頂端財富佔比與整體不平等</h1>
+        <p class="lead">前 10%、前 1%、前 0.1% 與前 0.01% 的時間序列，用來觀察財富集中於頂端群體的程度；吉尼係數呈現整體分配不均。</p>
+      </section>
+
+      <section class="section-grid">
+        <div class="section-heading">
+          <p class="eyebrow">Top Shares</p>
+          <h2>頂端財富佔全體比例</h2>
+          <p>可直接比較 2004 至 2023 年間不同頂端群體的財富份額變化。</p>
+        </div>
+        <div class="chart-panel wide">
+          <div class="panel-title"><h3>財富佔比</h3><span>%</span></div>
+          <canvas id="topShareChart"></canvas>
+        </div>
+        <div class="chart-panel wide">
+          <div class="panel-title"><h3>吉尼係數與主要資產貢獻</h3><span>0-1</span></div>
+          <canvas id="giniContributionChart"></canvas>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer"><span>資料版本：couple_23_pind</span><span>單位：2016 年實質新台幣百萬元</span></footer>
+    <script src="assets/app.js"></script>
+  </body>
+</html>

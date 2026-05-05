@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>資料下載 | 台灣財富分配資料庫</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body data-page="data">
+    <header class="site-header">
+      <nav class="nav" aria-label="主要導覽">
+        <a href="index.html" class="brand"><span class="brand-mark">TW</span><span><strong>台灣財富分配資料庫</strong><small>政大台灣研究中心</small></span></a>
+        <div class="nav-links">
+          <a href="concentration.html">財富集中</a>
+          <a href="composition.html">資產組成</a>
+          <a href="age.html">年齡世代</a>
+          <a href="methods.html">研究方法</a>
+          <a href="data.html" aria-current="page">資料下載</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero section-band">
+        <p class="eyebrow">Data</p>
+        <h1>資料下載與工作表說明</h1>
+        <p class="lead">網站目前使用 <code>wealth_20260424_中文版.xlsx</code> 轉出的 JSON。原始 Excel 與 README 位於研究資料夾，本頁提供網站資料與主要工作表說明。</p>
+      </section>
+
+      <section class="download-band">
+        <div>
+          <h2>網站資料</h2>
+          <p>JSON 檔包含頂端財富佔比、資產組成、年齡別平均財富、吉尼係數、跨期財富成長率。</p>
+        </div>
+        <div class="download-actions">
+          <a href="data/wealth.json" download>下載 wealth.json</a>
+          <a href="README.md">查看 README</a>
+        </div>
+      </section>
+
+      <section class="table-list section-band">
+        <article><h2>頂端財富佔比</h2><p>年份乘以頂端群體，主要欄位為財富佔全體比例。</p></article>
+        <article><h2>資產組成分解</h2><p>年份乘以六個財富等級，呈現平均資產與負債組成。</p></article>
+        <article><h2>各年齡平均財富</h2><p>年份乘以年齡群體，呈現平均財富與年齡群體財富佔比。</p></article>
+        <article><h2>吉尼係數</h2><p>每年整體財富不平等程度與資產類別貢獻。</p></article>
+        <article><h2>跨期財富成長率</h2><p>依單歲年齡比較 2023 vs 2004、2023 vs 2014、2014 vs 2004。</p></article>
+      </section>
+    </main>
+
+    <footer class="footer"><span>資料來源：台灣財政部財稅資料中心（財政資訊中心）</span><span>最後更新：2026-04-24</span></footer>
+  </body>
+</html>

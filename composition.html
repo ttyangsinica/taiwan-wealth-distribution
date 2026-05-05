@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>資產組成 | 台灣財富分配資料庫</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+  </head>
+  <body data-page="composition">
+    <header class="site-header">
+      <nav class="nav" aria-label="主要導覽">
+        <a href="index.html" class="brand"><span class="brand-mark">TW</span><span><strong>台灣財富分配資料庫</strong><small>政大台灣研究中心</small></span></a>
+        <div class="nav-links">
+          <a href="concentration.html">財富集中</a>
+          <a href="composition.html" aria-current="page">資產組成</a>
+          <a href="age.html">年齡世代</a>
+          <a href="methods.html">研究方法</a>
+          <a href="data.html">資料下載</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero section-band">
+        <p class="eyebrow">Portfolio</p>
+        <h1>不同財富等級的資產組成</h1>
+        <p class="lead">資產組成拆成兩個視角：低財富三組看一般成人財富結構，top 1% 三組看高財富群體中股票、非上市持股與間接持股的重要性。</p>
+        <div class="control-row"><label for="assetYear">年份</label><select id="assetYear"></select></div>
+      </section>
+
+      <section class="two-chart section-band">
+        <div class="chart-panel">
+          <div class="panel-title"><h3>低財富三組：後 50% 至 P90-P99</h3><span>百萬元</span></div>
+          <canvas id="assetLowChart"></canvas>
+        </div>
+        <div class="chart-panel">
+          <div class="panel-title"><h3>Top 1% 三組：P99 以上</h3><span>百萬元</span></div>
+          <canvas id="assetTopChart"></canvas>
+        </div>
+      </section>
+
+      <section class="note-band section-band">
+        <h2>讀圖說明</h2>
+        <p>每一根長條為該財富等級的每人平均資產組成。股票採主要使用版本：上市櫃股票以市值計算，非上市公司股票取淨值與面額較大者，間接持股也採相同邏輯。</p>
+      </section>
+    </main>
+
+    <footer class="footer"><span>財富等級 4、5、6 合計為 top 1%</span><span>負債以負值呈現</span></footer>
+    <script src="assets/app.js"></script>
+  </body>
+</html>

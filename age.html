@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>年齡世代 | 台灣財富分配資料庫</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+  </head>
+  <body data-page="age">
+    <header class="site-header">
+      <nav class="nav" aria-label="主要導覽">
+        <a href="index.html" class="brand"><span class="brand-mark">TW</span><span><strong>台灣財富分配資料庫</strong><small>政大台灣研究中心</small></span></a>
+        <div class="nav-links">
+          <a href="concentration.html">財富集中</a>
+          <a href="composition.html">資產組成</a>
+          <a href="age.html" aria-current="page">年齡世代</a>
+          <a href="methods.html">研究方法</a>
+          <a href="data.html">資料下載</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero section-band">
+        <p class="eyebrow">Life Cycle</p>
+        <h1>年齡別財富與跨期成長</h1>
+        <p class="lead">年齡群體平均財富呈現生命週期累積，單歲年齡的跨期成長率則可比較不同世代在近二十年間的財富變化。</p>
+        <div class="control-row"><label for="ageYear">年份</label><select id="ageYear"></select></div>
+      </section>
+
+      <section class="two-chart section-band">
+        <div class="chart-panel">
+          <div class="panel-title"><h3>各年齡群體平均財富</h3><span>百萬元</span></div>
+          <canvas id="ageChart"></canvas>
+        </div>
+        <div class="chart-panel">
+          <div class="panel-title"><h3>2023 相對 2004 財富成長率</h3><span>%</span></div>
+          <canvas id="growthChart"></canvas>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer"><span>年齡群體為十歲一組；70 歲以上合併</span><span>跨期成長率以 2023 年單歲年齡為基準</span></footer>
+    <script src="assets/app.js"></script>
+  </body>
+</html>
