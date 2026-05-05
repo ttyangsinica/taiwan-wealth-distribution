@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>台灣財富分配資料庫 | 政治大學台灣研究中心</title>
+    <meta
+      name="description"
+      content="政治大學台灣研究中心建構之台灣財富分配資訊，呈現 2004 至 2023 年頂端財富佔比、吉尼係數、年齡別財富與資產組成。"
+    />
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="主要導覽">
+        <a href="#overview" class="brand">
+          <span class="brand-mark">TW</span>
+          <span>
+            <strong>台灣財富分配資料庫</strong>
+            <small>政大台灣研究中心</small>
+          </span>
+        </a>
+        <div class="nav-links">
+          <a href="#concentration">財富集中</a>
+          <a href="#composition">資產組成</a>
+          <a href="#age">年齡分布</a>
+          <a href="#download">資料下載</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="overview" class="hero section-band">
+        <div class="hero-copy">
+          <p class="eyebrow">2004-2023 Taiwan Wealth Distribution</p>
+          <h1>台灣財富分配資訊</h1>
+          <p class="lead">
+            以財稅資料建構的個人淨財富統計，追蹤台灣成人財富集中、資產結構與世代差異。
+          </p>
+          <div class="meta-row">
+            <span>版本：<strong id="versionLabel">載入中</strong></span>
+            <span>更新：<strong id="updateLabel">載入中</strong></span>
+            <span>單位：2016 年實質新台幣百萬元</span>
+          </div>
+        </div>
+        <div class="hero-chart" aria-label="頂端財富佔比摘要">
+          <canvas id="heroChart"></canvas>
+        </div>
+      </section>
+
+      <section class="kpi-strip" aria-label="最新年度關鍵指標">
+        <article>
+          <span>前 10% 財富佔比</span>
+          <strong id="kpiTop10">--</strong>
+        </article>
+        <article>
+          <span>前 1% 財富佔比</span>
+          <strong id="kpiTop1">--</strong>
+        </article>
+        <article>
+          <span>前 0.01% 財富佔比</span>
+          <strong id="kpiTop001">--</strong>
+        </article>
+        <article>
+          <span>整體吉尼係數</span>
+          <strong id="kpiGini">--</strong>
+        </article>
+      </section>
+
+      <section id="concentration" class="section-grid">
+        <div class="section-heading">
+          <p class="eyebrow">Concentration</p>
+          <h2>頂端財富佔比與整體不平等</h2>
+          <p>
+            前 10%、前 1%、前 0.1% 與前 0.01% 的財富佔比，可觀察財富集中在頂端群體的程度；吉尼係數則呈現整體財富分配不均。
+          </p>
+        </div>
+        <div class="chart-panel wide">
+          <div class="panel-title">
+            <h3>頂端財富佔全體比例</h3>
+            <span>%</span>
+          </div>
+          <canvas id="topShareChart"></canvas>
+        </div>
+        <div class="chart-panel">
+          <div class="panel-title">
+            <h3>財富吉尼係數</h3>
+            <span>0-1</span>
+          </div>
+          <canvas id="giniChart"></canvas>
+        </div>
+      </section>
+
+      <section id="composition" class="section-grid alt">
+        <div class="section-heading">
+          <p class="eyebrow">Portfolio</p>
+          <h2>不同財富等級的資產組成</h2>
+          <p>
+            各財富分位群體的平均淨財富，由房地產淨值、存款、股票、間接持股與負債共同構成。
+          </p>
+        </div>
+        <div class="control-row" aria-label="選擇資產組成年份">
+          <label for="assetYear">年份</label>
+          <select id="assetYear"></select>
+        </div>
+        <div class="chart-panel full">
+          <div class="panel-title">
+            <h3>平均資產組成</h3>
+            <span>百萬元</span>
+          </div>
+          <canvas id="assetChart"></canvas>
+        </div>
+      </section>
+
+      <section id="age" class="section-grid">
+        <div class="section-heading">
+          <p class="eyebrow">Life Cycle</p>
+          <h2>年齡別財富與跨期成長</h2>
+          <p>
+            年齡群體平均財富呈現生命週期累積，單歲年齡的跨期成長率則可比較不同世代在近二十年間的財富變化。
+          </p>
+        </div>
+        <div class="control-row" aria-label="選擇年齡別財富年份">
+          <label for="ageYear">年份</label>
+          <select id="ageYear"></select>
+        </div>
+        <div class="chart-panel">
+          <div class="panel-title">
+            <h3>各年齡群體平均財富</h3>
+            <span>百萬元</span>
+          </div>
+          <canvas id="ageChart"></canvas>
+        </div>
+        <div class="chart-panel">
+          <div class="panel-title">
+            <h3>2023 相對 2004 財富成長率</h3>
+            <span>%</span>
+          </div>
+          <canvas id="growthChart"></canvas>
+        </div>
+      </section>
+
+      <section id="download" class="download-band">
+        <div>
+          <p class="eyebrow">Data</p>
+          <h2>資料與方法</h2>
+          <p>
+            淨財富定義為房地產淨值加金融資產，再扣除負債。已婚夫妻財富採合計後除以二，讓每位已婚者登記相同財富水準。
+          </p>
+        </div>
+        <div class="download-actions">
+          <a href="data/wealth.json" download>下載網站資料 JSON</a>
+          <a href="README.md">查看網站說明</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>資料來源：台灣財政部財稅資料中心（財政資訊中心）</span>
+      <span>研究引用資訊後續提供</span>
+    </footer>
+
+    <script src="assets/app.js"></script>
+  </body>
+</html>

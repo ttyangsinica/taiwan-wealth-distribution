@@ -1,0 +1,4630 @@
+{
+  "summary": {
+    "version": "couple_23_pind",
+    "sourceFile": "wealth_20260424_中文版.xlsx",
+    "lastUpdated": "2026-04-24",
+    "latestYear": 2023,
+    "top1LatestShare": 26.73681831359863,
+    "top10LatestShare": 66.15135955810547,
+    "top001LatestShare": 5.028234481811523,
+    "latestGini": 0.8152649402618408,
+    "averageNetWealthLatest": 55.51838684082031
+  },
+  "topShares": [
+    {
+      "group": "top10",
+      "year": 2004,
+      "population": 2263359,
+      "share": 68.38813018798828,
+      "realEstateShare": 21.53303718566895,
+      "depositShare": 1.989792585372925,
+      "listedStockShare": 2.529151439666748,
+      "privateStockShare": 2.007732629776001,
+      "indirectListedShare": 0.2102622240781784,
+      "indirectPrivateShare": 0.2013799250125885,
+      "averageNetWealth": 28.47135734558105
+    },
+    {
+      "group": "top10",
+      "year": 2005,
+      "population": 2283294,
+      "share": 68.23521423339844,
+      "realEstateShare": 21.222900390625,
+      "depositShare": 2.110157012939453,
+      "listedStockShare": 2.410875082015991,
+      "privateStockShare": 2.03311824798584,
+      "indirectListedShare": 0.2759517431259155,
+      "indirectPrivateShare": 0.227494016289711,
+      "averageNetWealth": 28.28049468994141
+    },
+    {
+      "group": "top10",
+      "year": 2006,
+      "population": 2299110,
+      "share": 68.2658920288086,
+      "realEstateShare": 21.45275115966797,
+      "depositShare": 2.318019866943359,
+      "listedStockShare": 2.397560119628906,
+      "privateStockShare": 2.24474048614502,
+      "indirectListedShare": 0.3086370527744293,
+      "indirectPrivateShare": 0.3585022687911987,
+      "averageNetWealth": 29.0802116394043
+    },
+    {
+      "group": "top10",
+      "year": 2007,
+      "population": 2312107,
+      "share": 68.2913589477539,
+      "realEstateShare": 21.38195610046387,
+      "depositShare": 2.790528059005737,
+      "listedStockShare": 3.515012741088867,
+      "privateStockShare": 2.320056676864624,
+      "indirectListedShare": 0.4581374824047089,
+      "indirectPrivateShare": 0.3643181025981903,
+      "averageNetWealth": 30.85091781616211
+    },
+    {
+      "group": "top10",
+      "year": 2008,
+      "population": 2324185,
+      "share": 66.97714233398438,
+      "realEstateShare": 20.80291748046875,
+      "depositShare": 2.996591329574585,
+      "listedStockShare": 2.382350444793701,
+      "privateStockShare": 2.104496717453003,
+      "indirectListedShare": 0.2943652272224426,
+      "indirectPrivateShare": 0.29731285572052,
+      "averageNetWealth": 28.89066505432129
+    },
+    {
+      "group": "top10",
+      "year": 2009,
+      "population": 2330040,
+      "share": 67.19952392578125,
+      "realEstateShare": 20.89235496520996,
+      "depositShare": 3.98248553276062,
+      "listedStockShare": 2.313304662704468,
+      "privateStockShare": 2.260079145431519,
+      "indirectListedShare": 0.2444944977760315,
+      "indirectPrivateShare": 0.3729986250400543,
+      "averageNetWealth": 30.07884216308594
+    },
+    {
+      "group": "top10",
+      "year": 2010,
+      "population": 2332250,
+      "share": 67.92821502685547,
+      "realEstateShare": 22.52374839782715,
+      "depositShare": 4.827450752258301,
+      "listedStockShare": 2.760128974914551,
+      "privateStockShare": 2.416108846664429,
+      "indirectListedShare": 0.2960770130157471,
+      "indirectPrivateShare": 0.396327942609787,
+      "averageNetWealth": 33.2283935546875
+    },
+    {
+      "group": "top10",
+      "year": 2011,
+      "population": 2337956,
+      "share": 67.54415893554688,
+      "realEstateShare": 24.11307525634766,
+      "depositShare": 4.827802181243896,
+      "listedStockShare": 2.702945947647095,
+      "privateStockShare": 2.421687364578247,
+      "indirectListedShare": 0.3178281188011169,
+      "indirectPrivateShare": 0.3659700751304626,
+      "averageNetWealth": 34.75727462768555
+    },
+    {
+      "group": "top10",
+      "year": 2012,
+      "population": 2346317,
+      "share": 67.3209228515625,
+      "realEstateShare": 27.80705642700195,
+      "depositShare": 4.612221717834473,
+      "listedStockShare": 2.224889039993286,
+      "privateStockShare": 2.487320899963379,
+      "indirectListedShare": 0.2950676083564758,
+      "indirectPrivateShare": 0.3906554281711578,
+      "averageNetWealth": 37.82405090332031
+    },
+    {
+      "group": "top10",
+      "year": 2013,
+      "population": 2349755,
+      "share": 67.43312072753906,
+      "realEstateShare": 30.72904777526855,
+      "depositShare": 4.904688835144043,
+      "listedStockShare": 2.477730751037598,
+      "privateStockShare": 2.643662214279175,
+      "indirectListedShare": 0.3498629629611969,
+      "indirectPrivateShare": 0.4681831300258636,
+      "averageNetWealth": 41.5794677734375
+    },
+    {
+      "group": "top10",
+      "year": 2014,
+      "population": 2355846,
+      "share": 67.43157196044922,
+      "realEstateShare": 32.89151382446289,
+      "depositShare": 4.950121879577637,
+      "listedStockShare": 2.762489080429077,
+      "privateStockShare": 2.684298753738403,
+      "indirectListedShare": 0.3954512476921082,
+      "indirectPrivateShare": 0.4893194437026978,
+      "averageNetWealth": 44.17859268188477
+    },
+    {
+      "group": "top10",
+      "year": 2015,
+      "population": 2363283,
+      "share": 67.251708984375,
+      "realEstateShare": 33.83635711669922,
+      "depositShare": 5.320251941680908,
+      "listedStockShare": 2.455446481704712,
+      "privateStockShare": 2.774413585662842,
+      "indirectListedShare": 0.3814392685890198,
+      "indirectPrivateShare": 0.5234487056732178,
+      "averageNetWealth": 45.2971305847168
+    },
+    {
+      "group": "top10",
+      "year": 2016,
+      "population": 2368190,
+      "share": 67.1040267944336,
+      "realEstateShare": 33.28267288208008,
+      "depositShare": 5.671145915985107,
+      "listedStockShare": 2.522183418273926,
+      "privateStockShare": 2.86531400680542,
+      "indirectListedShare": 0.4036203622817993,
+      "indirectPrivateShare": 0.5596044063568115,
+      "averageNetWealth": 45.30943298339844
+    },
+    {
+      "group": "top10",
+      "year": 2017,
+      "population": 2371042,
+      "share": 67.09447479248047,
+      "realEstateShare": 33.84226608276367,
+      "depositShare": 5.881332874298096,
+      "listedStockShare": 2.659029722213745,
+      "privateStockShare": 3.018195867538452,
+      "indirectListedShare": 0.433202713727951,
+      "indirectPrivateShare": 0.627100944519043,
+      "averageNetWealth": 46.46493911743164
+    },
+    {
+      "group": "top10",
+      "year": 2018,
+      "population": 2372197,
+      "share": 67.00720977783203,
+      "realEstateShare": 34.04531097412109,
+      "depositShare": 5.504223346710205,
+      "listedStockShare": 2.703969717025757,
+      "privateStockShare": 3.063587665557861,
+      "indirectListedShare": 0.4451667070388794,
+      "indirectPrivateShare": 0.6446453332901001,
+      "averageNetWealth": 46.41126251220703
+    },
+    {
+      "group": "top10",
+      "year": 2019,
+      "population": 2372152,
+      "share": 66.96781158447266,
+      "realEstateShare": 34.90909576416016,
+      "depositShare": 5.477855682373047,
+      "listedStockShare": 2.712198495864868,
+      "privateStockShare": 3.306388854980469,
+      "indirectListedShare": 0.4788462817668915,
+      "indirectPrivateShare": 0.7528097629547119,
+      "averageNetWealth": 47.64340209960938
+    },
+    {
+      "group": "top10",
+      "year": 2020,
+      "population": 2371216,
+      "share": 66.83793640136719,
+      "realEstateShare": 35.74546051025391,
+      "depositShare": 6.436747550964355,
+      "listedStockShare": 3.068313360214233,
+      "privateStockShare": 3.515519380569458,
+      "indirectListedShare": 0.5181464552879333,
+      "indirectPrivateShare": 0.9201961159706116,
+      "averageNetWealth": 50.21170043945313
+    },
+    {
+      "group": "top10",
+      "year": 2021,
+      "population": 2369348,
+      "share": 66.57240295410156,
+      "realEstateShare": 36.97430419921875,
+      "depositShare": 7.211157321929932,
+      "listedStockShare": 4.204235553741455,
+      "privateStockShare": 3.792241811752319,
+      "indirectListedShare": 0.6616076231002808,
+      "indirectPrivateShare": 1.098860144615173,
+      "averageNetWealth": 53.95121002197266
+    },
+    {
+      "group": "top10",
+      "year": 2022,
+      "population": 2362784,
+      "share": 66.1574478149414,
+      "realEstateShare": 38.14138412475586,
+      "depositShare": 6.409539222717285,
+      "listedStockShare": 3.621746778488159,
+      "privateStockShare": 3.779689311981201,
+      "indirectListedShare": 0.5980783700942993,
+      "indirectPrivateShare": 1.093361854553223,
+      "averageNetWealth": 53.65539169311523
+    },
+    {
+      "group": "top10",
+      "year": 2023,
+      "population": 2355478,
+      "share": 66.15135955810547,
+      "realEstateShare": 39.85861206054688,
+      "depositShare": 5.543385982513428,
+      "listedStockShare": 4.059942245483398,
+      "privateStockShare": 4.090732574462891,
+      "indirectListedShare": 0.7496368288993835,
+      "indirectPrivateShare": 1.20090389251709,
+      "averageNetWealth": 55.51838684082031
+    },
+    {
+      "group": "top1",
+      "year": 2004,
+      "population": 226339,
+      "share": 26.05429649353027,
+      "realEstateShare": 75.45325469970703,
+      "depositShare": 3.328042030334473,
+      "listedStockShare": 14.82592487335205,
+      "privateStockShare": 10.9446496963501,
+      "indirectListedShare": 2.027185440063477,
+      "indirectPrivateShare": 1.884026288986206,
+      "averageNetWealth": 108.4630813598633
+    },
+    {
+      "group": "top1",
+      "year": 2005,
+      "population": 228330,
+      "share": 26.21916961669922,
+      "realEstateShare": 74.59217071533203,
+      "depositShare": 3.542964220046997,
+      "listedStockShare": 14.38672924041748,
+      "privateStockShare": 11.33476066589355,
+      "indirectListedShare": 2.682895183563232,
+      "indirectPrivateShare": 2.128398418426514,
+      "averageNetWealth": 108.6679229736328
+    },
+    {
+      "group": "top1",
+      "year": 2006,
+      "population": 229911,
+      "share": 26.50823974609375,
+      "realEstateShare": 74.82070922851562,
+      "depositShare": 4.149055004119873,
+      "listedStockShare": 14.17272281646729,
+      "privateStockShare": 13.35348033905029,
+      "indirectListedShare": 3.005500793457031,
+      "indirectPrivateShare": 3.419506072998047,
+      "averageNetWealth": 112.9209747314453
+    },
+    {
+      "group": "top1",
+      "year": 2007,
+      "population": 231212,
+      "share": 27.20059394836426,
+      "realEstateShare": 74.0035171508789,
+      "depositShare": 5.023213863372803,
+      "listedStockShare": 21.6330394744873,
+      "privateStockShare": 14.1933012008667,
+      "indirectListedShare": 4.49515962600708,
+      "indirectPrivateShare": 3.465965032577515,
+      "averageNetWealth": 122.876823425293
+    },
+    {
+      "group": "top1",
+      "year": 2008,
+      "population": 232420,
+      "share": 25.28767013549805,
+      "realEstateShare": 71.9706039428711,
+      "depositShare": 5.50742769241333,
+      "listedStockShare": 13.45957183837891,
+      "privateStockShare": 12.45360851287842,
+      "indirectListedShare": 2.85666561126709,
+      "indirectPrivateShare": 2.792075395584106,
+      "averageNetWealth": 109.0795288085938
+    },
+    {
+      "group": "top1",
+      "year": 2009,
+      "population": 233007,
+      "share": 25.34097862243652,
+      "realEstateShare": 72.9969253540039,
+      "depositShare": 7.359353542327881,
+      "listedStockShare": 13.13937473297119,
+      "privateStockShare": 13.97542762756348,
+      "indirectListedShare": 2.360375642776489,
+      "indirectPrivateShare": 3.536178112030029,
+      "averageNetWealth": 113.4186553955078
+    },
+    {
+      "group": "top1",
+      "year": 2010,
+      "population": 233226,
+      "share": 25.94553565979004,
+      "realEstateShare": 80.11969757080078,
+      "depositShare": 9.302347183227539,
+      "listedStockShare": 15.81025695800781,
+      "privateStockShare": 15.04647731781006,
+      "indirectListedShare": 2.862637996673584,
+      "indirectPrivateShare": 3.743022203445435,
+      "averageNetWealth": 126.9237899780273
+    },
+    {
+      "group": "top1",
+      "year": 2011,
+      "population": 233796,
+      "share": 25.8881721496582,
+      "realEstateShare": 86.90325927734375,
+      "depositShare": 9.145263671875,
+      "listedStockShare": 15.5824556350708,
+      "privateStockShare": 15.05683040618896,
+      "indirectListedShare": 3.062824964523315,
+      "indirectPrivateShare": 3.415580272674561,
+      "averageNetWealth": 133.2077331542969
+    },
+    {
+      "group": "top1",
+      "year": 2012,
+      "population": 234633,
+      "share": 25.81621551513672,
+      "realEstateShare": 102.1227569580078,
+      "depositShare": 8.311603546142578,
+      "listedStockShare": 12.48631954193115,
+      "privateStockShare": 15.62337398529053,
+      "indirectListedShare": 2.828031778335571,
+      "indirectPrivateShare": 3.624835252761841,
+      "averageNetWealth": 145.0345306396484
+    },
+    {
+      "group": "top1",
+      "year": 2013,
+      "population": 234978,
+      "share": 26.38223075866699,
+      "realEstateShare": 115.0129928588867,
+      "depositShare": 8.551898002624512,
+      "listedStockShare": 14.49053859710693,
+      "privateStockShare": 16.88139533996582,
+      "indirectListedShare": 3.350133180618286,
+      "indirectPrivateShare": 4.353150367736816,
+      "averageNetWealth": 162.6705932617188
+    },
+    {
+      "group": "top1",
+      "year": 2014,
+      "population": 235586,
+      "share": 26.41193008422852,
+      "realEstateShare": 122.7344665527344,
+      "depositShare": 8.754861831665039,
+      "listedStockShare": 16.16285133361816,
+      "privateStockShare": 17.06970405578613,
+      "indirectListedShare": 3.782405376434326,
+      "indirectPrivateShare": 4.515735626220703,
+      "averageNetWealth": 173.0479278564453
+    },
+    {
+      "group": "top1",
+      "year": 2015,
+      "population": 236331,
+      "share": 26.15025329589844,
+      "realEstateShare": 126.2165451049805,
+      "depositShare": 9.318705558776855,
+      "listedStockShare": 14.45886707305908,
+      "privateStockShare": 17.66404342651367,
+      "indirectListedShare": 3.632997751235962,
+      "indirectPrivateShare": 4.804055213928223,
+      "averageNetWealth": 176.1238555908203
+    },
+    {
+      "group": "top1",
+      "year": 2016,
+      "population": 236819,
+      "share": 26.0379638671875,
+      "realEstateShare": 123.3807983398438,
+      "depositShare": 10.06212329864502,
+      "listedStockShare": 14.83589553833008,
+      "privateStockShare": 18.53344345092773,
+      "indirectListedShare": 3.844545602798462,
+      "indirectPrivateShare": 5.137126445770264,
+      "averageNetWealth": 175.8186187744141
+    },
+    {
+      "group": "top1",
+      "year": 2017,
+      "population": 237105,
+      "share": 26.00487518310547,
+      "realEstateShare": 123.7938003540039,
+      "depositShare": 10.79018020629883,
+      "listedStockShare": 15.7185001373291,
+      "privateStockShare": 19.88884925842285,
+      "indirectListedShare": 4.133517265319824,
+      "indirectPrivateShare": 5.751387119293213,
+      "averageNetWealth": 180.1022033691406
+    },
+    {
+      "group": "top1",
+      "year": 2018,
+      "population": 237221,
+      "share": 26.0955924987793,
+      "realEstateShare": 123.8158111572266,
+      "depositShare": 10.94943332672119,
+      "listedStockShare": 15.63410472869873,
+      "privateStockShare": 20.19295883178711,
+      "indirectListedShare": 4.237098693847656,
+      "indirectPrivateShare": 5.883663177490234,
+      "averageNetWealth": 180.7475433349609
+    },
+    {
+      "group": "top1",
+      "year": 2019,
+      "population": 237216,
+      "share": 26.36748313903809,
+      "realEstateShare": 125.7786865234375,
+      "depositShare": 12.28444671630859,
+      "listedStockShare": 15.63937854766846,
+      "privateStockShare": 22.37174034118652,
+      "indirectListedShare": 4.566916942596436,
+      "indirectPrivateShare": 6.89360523223877,
+      "averageNetWealth": 187.5873565673828
+    },
+    {
+      "group": "top1",
+      "year": 2020,
+      "population": 237124,
+      "share": 26.26580810546875,
+      "realEstateShare": 127.8877182006836,
+      "depositShare": 14.41403484344482,
+      "listedStockShare": 17.6195011138916,
+      "privateStockShare": 23.96946907043457,
+      "indirectListedShare": 4.937593936920166,
+      "indirectPrivateShare": 8.419272422790527,
+      "averageNetWealth": 197.3090362548828
+    },
+    {
+      "group": "top1",
+      "year": 2021,
+      "population": 236936,
+      "share": 26.29982566833496,
+      "realEstateShare": 129.6945648193359,
+      "depositShare": 16.69128608703613,
+      "listedStockShare": 23.96276092529297,
+      "privateStockShare": 26.29848289489746,
+      "indirectListedShare": 6.324044704437256,
+      "indirectPrivateShare": 10.06895160675049,
+      "averageNetWealth": 213.111328125
+    },
+    {
+      "group": "top1",
+      "year": 2022,
+      "population": 236280,
+      "share": 26.03458213806152,
+      "realEstateShare": 133.7614288330078,
+      "depositShare": 15.69345569610596,
+      "listedStockShare": 19.90032577514648,
+      "privateStockShare": 26.08076477050781,
+      "indirectListedShare": 5.676506996154785,
+      "indirectPrivateShare": 9.931453704833984,
+      "averageNetWealth": 211.1338653564453
+    },
+    {
+      "group": "top1",
+      "year": 2023,
+      "population": 235550,
+      "share": 26.73681831359863,
+      "realEstateShare": 138.1291656494141,
+      "depositShare": 16.6061840057373,
+      "listedStockShare": 22.45797157287598,
+      "privateStockShare": 28.99620246887207,
+      "indirectListedShare": 7.169119834899902,
+      "indirectPrivateShare": 10.92176532745361,
+      "averageNetWealth": 224.3967895507813
+    },
+    {
+      "group": "top01",
+      "year": 2004,
+      "population": 22635,
+      "share": 9.733870506286621,
+      "realEstateShare": 214.5659332275391,
+      "depositShare": 7.674816608428955,
+      "listedStockShare": 92.70315551757812,
+      "privateStockShare": 56.38471221923828,
+      "indirectListedShare": 18.06727981567383,
+      "indirectPrivateShare": 15.57534122467041,
+      "averageNetWealth": 404.9712219238281
+    },
+    {
+      "group": "top01",
+      "year": 2005,
+      "population": 22834,
+      "share": 10.17041778564453,
+      "realEstateShare": 218.1161651611328,
+      "depositShare": 7.481595039367676,
+      "listedStockShare": 93.57814025878906,
+      "privateStockShare": 60.18795394897461,
+      "indirectListedShare": 24.45812034606934,
+      "indirectPrivateShare": 17.91276359558105,
+      "averageNetWealth": 421.7347412109375
+    },
+    {
+      "group": "top01",
+      "year": 2006,
+      "population": 22991,
+      "share": 10.64976596832275,
+      "realEstateShare": 217.81298828125,
+      "depositShare": 9.076064109802246,
+      "listedStockShare": 90.98587036132812,
+      "privateStockShare": 77.9671401977539,
+      "indirectListedShare": 27.52167701721191,
+      "indirectPrivateShare": 30.25946998596191,
+      "averageNetWealth": 453.6232299804688
+    },
+    {
+      "group": "top01",
+      "year": 2007,
+      "population": 23123,
+      "share": 11.49860668182373,
+      "realEstateShare": 213.2163238525391,
+      "depositShare": 9.652375221252441,
+      "listedStockShare": 139.5778961181641,
+      "privateStockShare": 84.59616088867188,
+      "indirectListedShare": 41.57469177246094,
+      "indirectPrivateShare": 30.19681930541992,
+      "averageNetWealth": 518.9879150390625
+    },
+    {
+      "group": "top01",
+      "year": 2008,
+      "population": 23244,
+      "share": 9.872695922851562,
+      "realEstateShare": 211.4655151367188,
+      "depositShare": 11.22320079803467,
+      "listedStockShare": 83.51455688476562,
+      "privateStockShare": 69.92203521728516,
+      "indirectListedShare": 25.79766464233398,
+      "indirectPrivateShare": 23.65836334228516,
+      "averageNetWealth": 425.6797790527344
+    },
+    {
+      "group": "top01",
+      "year": 2009,
+      "population": 23303,
+      "share": 10.04590129852295,
+      "realEstateShare": 218.0341796875,
+      "depositShare": 13.68495178222656,
+      "listedStockShare": 82.18721008300781,
+      "privateStockShare": 83.42556762695312,
+      "indirectListedShare": 20.92377090454102,
+      "indirectPrivateShare": 30.57143592834473,
+      "averageNetWealth": 449.0218200683594
+    },
+    {
+      "group": "top01",
+      "year": 2010,
+      "population": 23323,
+      "share": 10.49909973144531,
+      "realEstateShare": 256.2138061523438,
+      "depositShare": 9.523903846740723,
+      "listedStockShare": 99.08333587646484,
+      "privateStockShare": 91.05097961425781,
+      "indirectListedShare": 25.14416122436523,
+      "indirectPrivateShare": 32.12717437744141,
+      "averageNetWealth": 513.3276977539062
+    },
+    {
+      "group": "top01",
+      "year": 2011,
+      "population": 23380,
+      "share": 10.50060844421387,
+      "realEstateShare": 284.5,
+      "depositShare": 11.93642711639404,
+      "listedStockShare": 99.26885986328125,
+      "privateStockShare": 88.88304901123047,
+      "indirectListedShare": 26.7616138458252,
+      "indirectPrivateShare": 28.33834648132324,
+      "averageNetWealth": 539.8983154296875
+    },
+    {
+      "group": "top01",
+      "year": 2012,
+      "population": 23464,
+      "share": 10.3069429397583,
+      "realEstateShare": 341.1036987304688,
+      "depositShare": 13.05683517456055,
+      "listedStockShare": 78.05924987792969,
+      "privateStockShare": 92.36934661865234,
+      "indirectListedShare": 24.33883476257324,
+      "indirectPrivateShare": 29.59982299804688,
+      "averageNetWealth": 578.7053833007812
+    },
+    {
+      "group": "top01",
+      "year": 2013,
+      "population": 23498,
+      "share": 10.85086059570313,
+      "realEstateShare": 394.557861328125,
+      "depositShare": 13.77793502807617,
+      "listedStockShare": 94.9546127319336,
+      "privateStockShare": 100.7721633911133,
+      "indirectListedShare": 28.8071231842041,
+      "indirectPrivateShare": 35.95771026611328,
+      "averageNetWealth": 668.9542236328125
+    },
+    {
+      "group": "top01",
+      "year": 2014,
+      "population": 23559,
+      "share": 10.77829551696777,
+      "realEstateShare": 412.6066589355469,
+      "depositShare": 17.18878555297852,
+      "listedStockShare": 105.906608581543,
+      "privateStockShare": 101.5641326904297,
+      "indirectListedShare": 32.17226409912109,
+      "indirectPrivateShare": 36.76389312744141,
+      "averageNetWealth": 706.3203735351562
+    },
+    {
+      "group": "top01",
+      "year": 2015,
+      "population": 23635,
+      "share": 10.51357841491699,
+      "realEstateShare": 421.7247314453125,
+      "depositShare": 16.07322883605957,
+      "listedStockShare": 96.17578125,
+      "privateStockShare": 104.2928085327148,
+      "indirectListedShare": 30.63361549377441,
+      "indirectPrivateShare": 38.91284942626953,
+      "averageNetWealth": 707.9262084960938
+    },
+    {
+      "group": "top01",
+      "year": 2016,
+      "population": 23683,
+      "share": 10.55670738220215,
+      "realEstateShare": 411.5068969726563,
+      "depositShare": 15.46606731414795,
+      "listedStockShare": 99.32730102539062,
+      "privateStockShare": 111.8262634277344,
+      "indirectListedShare": 32.58924102783203,
+      "indirectPrivateShare": 41.5614128112793,
+      "averageNetWealth": 712.386962890625
+    },
+    {
+      "group": "top01",
+      "year": 2017,
+      "population": 23710,
+      "share": 10.59382724761963,
+      "realEstateShare": 408.3279724121094,
+      "depositShare": 16.45445823669434,
+      "listedStockShare": 104.9159851074219,
+      "privateStockShare": 122.5302352905273,
+      "indirectListedShare": 34.82429885864258,
+      "indirectPrivateShare": 46.54118347167969,
+      "averageNetWealth": 733.7703857421875
+    },
+    {
+      "group": "top01",
+      "year": 2018,
+      "population": 23724,
+      "share": 10.59230518341064,
+      "realEstateShare": 404.59130859375,
+      "depositShare": 20.79879760742188,
+      "listedStockShare": 101.9787521362305,
+      "privateStockShare": 123.5134887695313,
+      "indirectListedShare": 35.50828552246094,
+      "indirectPrivateShare": 46.94512557983398,
+      "averageNetWealth": 733.5880126953125
+    },
+    {
+      "group": "top01",
+      "year": 2019,
+      "population": 23721,
+      "share": 10.85219669342041,
+      "realEstateShare": 406.7368469238281,
+      "depositShare": 27.62876319885254,
+      "listedStockShare": 101.638557434082,
+      "privateStockShare": 141.2356719970703,
+      "indirectListedShare": 38.60494995117188,
+      "indirectPrivateShare": 55.75604248046875,
+      "averageNetWealth": 771.9988403320312
+    },
+    {
+      "group": "top01",
+      "year": 2020,
+      "population": 23715,
+      "share": 10.90178203582764,
+      "realEstateShare": 413.2619323730469,
+      "depositShare": 27.31996917724609,
+      "listedStockShare": 114.0620880126953,
+      "privateStockShare": 153.3240356445313,
+      "indirectListedShare": 41.54174041748047,
+      "indirectPrivateShare": 68.01518249511719,
+      "averageNetWealth": 818.0260009765625
+    },
+    {
+      "group": "top01",
+      "year": 2021,
+      "population": 23695,
+      "share": 11.153883934021,
+      "realEstateShare": 414.4463195800781,
+      "depositShare": 24.76819038391113,
+      "listedStockShare": 154.6441955566406,
+      "privateStockShare": 172.5773010253906,
+      "indirectListedShare": 53.80213928222656,
+      "indirectPrivateShare": 81.88494110107422,
+      "averageNetWealth": 902.6624755859375
+    },
+    {
+      "group": "top01",
+      "year": 2022,
+      "population": 23629,
+      "share": 10.76549243927002,
+      "realEstateShare": 417.432861328125,
+      "depositShare": 36.76888656616211,
+      "listedStockShare": 126.6706695556641,
+      "privateStockShare": 166.1115264892578,
+      "indirectListedShare": 47.08141326904297,
+      "indirectPrivateShare": 78.40282440185547,
+      "averageNetWealth": 873.1320190429688
+    },
+    {
+      "group": "top01",
+      "year": 2023,
+      "population": 23555,
+      "share": 11.35344696044922,
+      "realEstateShare": 419.7388610839844,
+      "depositShare": 51.73798370361328,
+      "listedStockShare": 143.6503295898438,
+      "privateStockShare": 189.6439056396484,
+      "indirectListedShare": 60.70134353637695,
+      "indirectPrivateShare": 86.64126586914062,
+      "averageNetWealth": 953.0172729492188
+    },
+    {
+      "group": "top001",
+      "year": 2004,
+      "population": 2264,
+      "share": 3.869075775146484,
+      "realEstateShare": 532.17431640625,
+      "depositShare": 23.7071418762207,
+      "listedStockShare": 548.33447265625,
+      "privateStockShare": 253.5433349609375,
+      "indirectListedShare": 134.6925659179688,
+      "indirectPrivateShare": 105.7610473632813,
+      "averageNetWealth": 1598.212890625
+    },
+    {
+      "group": "top001",
+      "year": 2005,
+      "population": 2283,
+      "share": 4.278559684753418,
+      "realEstateShare": 575.9697875976562,
+      "depositShare": 22.64604759216309,
+      "listedStockShare": 578.1506958007812,
+      "privateStockShare": 278.9083862304688,
+      "indirectListedShare": 192.9299163818359,
+      "indirectPrivateShare": 121.610237121582,
+      "averageNetWealth": 1770.214965820313
+    },
+    {
+      "group": "top001",
+      "year": 2006,
+      "population": 2299,
+      "share": 4.746573925018311,
+      "realEstateShare": 570.8662719726562,
+      "depositShare": 27.20272636413574,
+      "listedStockShare": 548.4009399414062,
+      "privateStockShare": 416.4773254394531,
+      "indirectListedShare": 223.3419647216797,
+      "indirectPrivateShare": 232.3279571533203,
+      "averageNetWealth": 2018.6171875
+    },
+    {
+      "group": "top001",
+      "year": 2007,
+      "population": 2312,
+      "share": 5.35743236541748,
+      "realEstateShare": 533.96875,
+      "depositShare": 24.5661792755127,
+      "listedStockShare": 822.0531005859375,
+      "privateStockShare": 461.3540344238281,
+      "indirectListedShare": 330.8263244628906,
+      "indirectPrivateShare": 224.5854339599609,
+      "averageNetWealth": 2397.782958984375
+    },
+    {
+      "group": "top001",
+      "year": 2008,
+      "population": 2324,
+      "share": 4.142416477203369,
+      "realEstateShare": 559.5288696289062,
+      "depositShare": 32.08342742919922,
+      "listedStockShare": 479.8858947753906,
+      "privateStockShare": 344.7146911621094,
+      "indirectListedShare": 197.2462310791016,
+      "indirectPrivateShare": 164.4477081298828,
+      "averageNetWealth": 1778.134155273438
+    },
+    {
+      "group": "top001",
+      "year": 2009,
+      "population": 2331,
+      "share": 4.321017265319824,
+      "realEstateShare": 582.0738525390625,
+      "depositShare": 46.68460083007813,
+      "listedStockShare": 481.4732666015625,
+      "privateStockShare": 437.5977172851563,
+      "indirectListedShare": 149.6522674560547,
+      "indirectPrivateShare": 223.7286071777344,
+      "averageNetWealth": 1921.839233398438
+    },
+    {
+      "group": "top001",
+      "year": 2010,
+      "population": 2331,
+      "share": 4.553389549255371,
+      "realEstateShare": 719.9947509765625,
+      "depositShare": 20.73666572570801,
+      "listedStockShare": 587.396728515625,
+      "privateStockShare": 488.3614501953125,
+      "indirectListedShare": 177.7295989990234,
+      "indirectPrivateShare": 233.297119140625,
+      "averageNetWealth": 2228.20166015625
+    },
+    {
+      "group": "top001",
+      "year": 2011,
+      "population": 2339,
+      "share": 4.484652042388916,
+      "realEstateShare": 822.1221923828125,
+      "depositShare": 30.17100715637207,
+      "listedStockShare": 596.5892944335938,
+      "privateStockShare": 464.0707702636719,
+      "indirectListedShare": 189.7217559814453,
+      "indirectPrivateShare": 190.7058868408203,
+      "averageNetWealth": 2294.453125
+    },
+    {
+      "group": "top001",
+      "year": 2012,
+      "population": 2348,
+      "share": 4.249265670776367,
+      "realEstateShare": 1030.064331054688,
+      "depositShare": 37.09392547607422,
+      "listedStockShare": 446.8962707519531,
+      "privateStockShare": 495.890625,
+      "indirectListedShare": 167.1891326904297,
+      "indirectPrivateShare": 200.644775390625,
+      "averageNetWealth": 2378.58251953125
+    },
+    {
+      "group": "top001",
+      "year": 2013,
+      "population": 2350,
+      "share": 4.680738925933838,
+      "realEstateShare": 1259.981079101563,
+      "depositShare": 39.28091430664063,
+      "listedStockShare": 588.10986328125,
+      "privateStockShare": 549.3512573242188,
+      "indirectListedShare": 197.1539306640625,
+      "indirectPrivateShare": 251.8847351074219,
+      "averageNetWealth": 2886.0361328125
+    },
+    {
+      "group": "top001",
+      "year": 2014,
+      "population": 2355,
+      "share": 4.6051926612854,
+      "realEstateShare": 1279.66943359375,
+      "depositShare": 69.20899963378906,
+      "listedStockShare": 660.318603515625,
+      "privateStockShare": 544.8719482421875,
+      "indirectListedShare": 212.01708984375,
+      "indirectPrivateShare": 253.5100555419922,
+      "averageNetWealth": 3019.84619140625
+    },
+    {
+      "group": "top001",
+      "year": 2015,
+      "population": 2364,
+      "share": 4.308274745941162,
+      "realEstateShare": 1233.904174804688,
+      "depositShare": 43.53844451904297,
+      "listedStockShare": 607.3876342773438,
+      "privateStockShare": 547.01806640625,
+      "indirectListedShare": 194.7652130126953,
+      "indirectPrivateShare": 265.2568664550781,
+      "averageNetWealth": 2892.176025390625
+    },
+    {
+      "group": "top001",
+      "year": 2016,
+      "population": 2367,
+      "share": 4.358333110809326,
+      "realEstateShare": 1197.672729492188,
+      "depositShare": 41.77602005004883,
+      "listedStockShare": 638.788818359375,
+      "privateStockShare": 588.3626708984375,
+      "indirectListedShare": 202.6976623535156,
+      "indirectPrivateShare": 278.5256652832031,
+      "averageNetWealth": 2948.21875
+    },
+    {
+      "group": "top001",
+      "year": 2017,
+      "population": 2370,
+      "share": 4.422016143798828,
+      "realEstateShare": 1120.861694335938,
+      "depositShare": 45.99438095092773,
+      "listedStockShare": 706.7349853515625,
+      "privateStockShare": 669.5108642578125,
+      "indirectListedShare": 221.4735107421875,
+      "indirectPrivateShare": 318.5438537597656,
+      "averageNetWealth": 3084.084228515625
+    },
+    {
+      "group": "top001",
+      "year": 2018,
+      "population": 2372,
+      "share": 4.360187530517578,
+      "realEstateShare": 1097.692626953125,
+      "depositShare": 64.20323181152344,
+      "listedStockShare": 649.812744140625,
+      "privateStockShare": 669.9924926757812,
+      "indirectListedShare": 220.7716369628906,
+      "indirectPrivateShare": 309.0169372558594,
+      "averageNetWealth": 3013.16064453125
+    },
+    {
+      "group": "top001",
+      "year": 2019,
+      "population": 2372,
+      "share": 4.565728187561035,
+      "realEstateShare": 1069.848022460938,
+      "depositShare": 83.97386169433594,
+      "listedStockShare": 650.8568115234375,
+      "privateStockShare": 799.083251953125,
+      "indirectListedShare": 250.9870758056641,
+      "indirectPrivateShare": 383.0674438476563,
+      "averageNetWealth": 3240.62841796875
+    },
+    {
+      "group": "top001",
+      "year": 2020,
+      "population": 2372,
+      "share": 4.629180431365967,
+      "realEstateShare": 1058.126098632813,
+      "depositShare": 79.93278503417969,
+      "listedStockShare": 703.7327270507812,
+      "privateStockShare": 878.1973266601562,
+      "indirectListedShare": 270.0946044921875,
+      "indirectPrivateShare": 471.7376403808594,
+      "averageNetWealth": 3465.795166015625
+    },
+    {
+      "group": "top001",
+      "year": 2021,
+      "population": 2371,
+      "share": 4.983520030975342,
+      "realEstateShare": 1041.108032226563,
+      "depositShare": 71.86476135253906,
+      "listedStockShare": 972.0592651367188,
+      "privateStockShare": 1010.220031738281,
+      "indirectListedShare": 352.8455810546875,
+      "indirectPrivateShare": 571.3228759765625,
+      "averageNetWealth": 4023.912841796875
+    },
+    {
+      "group": "top001",
+      "year": 2022,
+      "population": 2364,
+      "share": 4.592602252960205,
+      "realEstateShare": 1046.955078125,
+      "depositShare": 109.1935272216797,
+      "listedStockShare": 783.4335327148438,
+      "privateStockShare": 948.8900146484375,
+      "indirectListedShare": 294.6731262207031,
+      "indirectPrivateShare": 526.5592651367188,
+      "averageNetWealth": 3715.33447265625
+    },
+    {
+      "group": "top001",
+      "year": 2023,
+      "population": 2355,
+      "share": 5.028234481811523,
+      "realEstateShare": 1045.866821289063,
+      "depositShare": 172.6224060058594,
+      "listedStockShare": 901.8015747070312,
+      "privateStockShare": 1102.235961914063,
+      "indirectListedShare": 402.179443359375,
+      "indirectPrivateShare": 590.9039916992188,
+      "averageNetWealth": 4222.82958984375
+    }
+  ],
+  "assetComposition": [
+    {
+      "year": 2004,
+      "class": 1,
+      "population": 11316790,
+      "realEstateNet": -0.06691325455904007,
+      "debt": 0.127289742231369,
+      "deposits": 0.006934395991265774,
+      "otherAssets": 0.0,
+      "listedStocks": 0.006500143557786942,
+      "privateStocks": 0.006148234941065311,
+      "indirectListedStocks": 1.037469792208867e-05,
+      "indirectPrivateStocks": 2.312022843398154e-05,
+      "averageNetWealth": -0.04729698598384857
+    },
+    {
+      "year": 2005,
+      "class": 1,
+      "population": 11416464,
+      "realEstateNet": -0.07659116387367249,
+      "debt": 0.1530026793479919,
+      "deposits": 0.00777178630232811,
+      "otherAssets": 0.0,
+      "listedStocks": 0.006414270028471947,
+      "privateStocks": 0.006451250519603491,
+      "indirectListedStocks": 9.307264008384664e-06,
+      "indirectPrivateStocks": 2.314081393706147e-05,
+      "averageNetWealth": -0.05592140927910805
+    },
+    {
+      "year": 2006,
+      "class": 1,
+      "population": 11495544,
+      "realEstateNet": -0.08247263729572296,
+      "debt": 0.1701505184173584,
+      "deposits": 0.008493220433592796,
+      "otherAssets": 0.0,
+      "listedStocks": 0.006578496657311916,
+      "privateStocks": 0.006666270084679127,
+      "indirectListedStocks": 8.579974746680818e-06,
+      "indirectPrivateStocks": 2.507165663701016e-05,
+      "averageNetWealth": -0.06070100143551826
+    },
+    {
+      "year": 2007,
+      "class": 1,
+      "population": 11560528,
+      "realEstateNet": -0.07749020308256149,
+      "debt": 0.1641220301389694,
+      "deposits": 0.00935298390686512,
+      "otherAssets": 3.960819594794884e-05,
+      "listedStocks": 0.007213785778731108,
+      "privateStocks": 0.006328146904706955,
+      "indirectListedStocks": 7.885608283686452e-06,
+      "indirectPrivateStocks": 2.334022792638279e-05,
+      "averageNetWealth": -0.05452444776892662
+    },
+    {
+      "year": 2008,
+      "class": 1,
+      "population": 11620927,
+      "realEstateNet": -0.06547757983207703,
+      "debt": 0.1481041461229324,
+      "deposits": 0.008894405327737331,
+      "otherAssets": 4.501454532146454e-05,
+      "listedStocks": 0.006639788392931223,
+      "privateStocks": 0.005502066109329462,
+      "indirectListedStocks": 1.023869663185906e-05,
+      "indirectPrivateStocks": 1.885331766970921e-05,
+      "averageNetWealth": -0.04436721280217171
+    },
+    {
+      "year": 2009,
+      "class": 1,
+      "population": 11650196,
+      "realEstateNet": -0.06741555780172348,
+      "debt": 0.1526250541210175,
+      "deposits": 0.007425906136631966,
+      "otherAssets": 6.62673483020626e-05,
+      "listedStocks": 0.007104975171387196,
+      "privateStocks": 0.005568506196141243,
+      "indirectListedStocks": 7.114426352927694e-06,
+      "indirectPrivateStocks": 3.045982884941623e-05,
+      "averageNetWealth": -0.04721232503652573
+    },
+    {
+      "year": 2010,
+      "class": 1,
+      "population": 11661242,
+      "realEstateNet": -0.05869163945317268,
+      "debt": 0.1391669809818268,
+      "deposits": 0.007469834294170141,
+      "otherAssets": 5.349980710889213e-05,
+      "listedStocks": 0.007561721839010715,
+      "privateStocks": 0.005459013860672712,
+      "indirectListedStocks": 8.84696601133328e-06,
+      "indirectPrivateStocks": 2.306180795130786e-05,
+      "averageNetWealth": -0.03811566159129143
+    },
+    {
+      "year": 2011,
+      "class": 1,
+      "population": 11689772,
+      "realEstateNet": -0.04698437824845314,
+      "debt": 0.1225888878107071,
+      "deposits": 0.009317957796156406,
+      "otherAssets": 3.846527761197649e-05,
+      "listedStocks": 0.007757455576211214,
+      "privateStocks": 0.005141099914908409,
+      "indirectListedStocks": 5.317381237546215e-06,
+      "indirectPrivateStocks": 2.754078741418198e-05,
+      "averageNetWealth": -0.02469654195010662
+    },
+    {
+      "year": 2012,
+      "class": 1,
+      "population": 11731587,
+      "realEstateNet": -0.03487711399793625,
+      "debt": 0.1010997742414474,
+      "deposits": 0.0107357008382678,
+      "otherAssets": 5.325065558281494e-06,
+      "listedStocks": 0.007470146752893925,
+      "privateStocks": 0.004700237419456244,
+      "indirectListedStocks": 5.326272457750747e-06,
+      "indirectPrivateStocks": 2.751816100499127e-05,
+      "averageNetWealth": -0.01193285826593637
+    },
+    {
+      "year": 2013,
+      "class": 1,
+      "population": 11748780,
+      "realEstateNet": -0.03374353051185608,
+      "debt": 0.1010265871882439,
+      "deposits": 0.0129880839958787,
+      "otherAssets": 3.631419531302527e-06,
+      "listedStocks": 0.007923180237412453,
+      "privateStocks": 0.00507314270362258,
+      "indirectListedStocks": 8.879851520759985e-06,
+      "indirectPrivateStocks": 4.154031194048002e-05,
+      "averageNetWealth": -0.007705071475356817
+    },
+    {
+      "year": 2014,
+      "class": 1,
+      "population": 11779224,
+      "realEstateNet": -0.03569843992590904,
+      "debt": 0.1070538684725761,
+      "deposits": 0.0157237071543932,
+      "otherAssets": 3.715655111591332e-06,
+      "listedStocks": 0.00863004382699728,
+      "privateStocks": 0.005532191600650549,
+      "indirectListedStocks": 4.454977442946984e-06,
+      "indirectPrivateStocks": 6.928640505066141e-05,
+      "averageNetWealth": -0.005735041573643684
+    },
+    {
+      "year": 2015,
+      "class": 1,
+      "population": 11816406,
+      "realEstateNet": -0.04002868011593819,
+      "debt": 0.1174915730953217,
+      "deposits": 0.01762361079454422,
+      "otherAssets": 3.869704869430279e-06,
+      "listedStocks": 0.008768590167164803,
+      "privateStocks": 0.006081342231482267,
+      "indirectListedStocks": 9.395455890626181e-06,
+      "indirectPrivateStocks": 7.74527361500077e-05,
+      "averageNetWealth": -0.007464419584721327
+    },
+    {
+      "year": 2016,
+      "class": 1,
+      "population": 11840944,
+      "realEstateNet": -0.04142164438962936,
+      "debt": 0.1230820566415787,
+      "deposits": 0.01653270050883293,
+      "otherAssets": 3.857637238979805e-06,
+      "listedStocks": 0.009009212255477905,
+      "privateStocks": 0.006438393145799637,
+      "indirectListedStocks": 1.098834763979539e-05,
+      "indirectPrivateStocks": 5.196438360144384e-05,
+      "averageNetWealth": -0.009374527260661125
+    },
+    {
+      "year": 2017,
+      "class": 1,
+      "population": 11855220,
+      "realEstateNet": -0.04471245408058167,
+      "debt": 0.1319270581007004,
+      "deposits": 0.01672891713678837,
+      "otherAssets": 1.616365580048296e-06,
+      "listedStocks": 0.009470069780945778,
+      "privateStocks": 0.006862335838377476,
+      "indirectListedStocks": 9.314820090366993e-06,
+      "indirectPrivateStocks": 8.804892422631383e-05,
+      "averageNetWealth": -0.01155214942991734
+    },
+    {
+      "year": 2018,
+      "class": 1,
+      "population": 11860985,
+      "realEstateNet": -0.04507442936301231,
+      "debt": 0.1364433765411377,
+      "deposits": 0.01831169240176678,
+      "otherAssets": 1.387871066071966e-06,
+      "listedStocks": 0.01083255745470524,
+      "privateStocks": 0.007058041635900736,
+      "indirectListedStocks": 1.003558281809092e-05,
+      "indirectPrivateStocks": 4.866035669692792e-05,
+      "averageNetWealth": -0.008812052197754383
+    },
+    {
+      "year": 2019,
+      "class": 1,
+      "population": 11860759,
+      "realEstateNet": -0.04627938568592072,
+      "debt": 0.145399272441864,
+      "deposits": 0.02092931419610977,
+      "otherAssets": 3.418429969315184e-06,
+      "listedStocks": 0.01166015863418579,
+      "privateStocks": 0.007690850645303726,
+      "indirectListedStocks": 9.400311682838947e-06,
+      "indirectPrivateStocks": 5.169571886654012e-05,
+      "averageNetWealth": -0.005934546701610088
+    },
+    {
+      "year": 2020,
+      "class": 1,
+      "population": 11856080,
+      "realEstateNet": -0.05059222877025604,
+      "debt": 0.1626091450452805,
+      "deposits": 0.02146854810416698,
+      "otherAssets": 3.703072252392303e-06,
+      "listedStocks": 0.01520115416496992,
+      "privateStocks": 0.00886413175612688,
+      "indirectListedStocks": 9.136830158240627e-06,
+      "indirectPrivateStocks": 7.34023706172593e-05,
+      "averageNetWealth": -0.004972153343260288
+    },
+    {
+      "year": 2021,
+      "class": 1,
+      "population": 11846740,
+      "realEstateNet": -0.04984748363494873,
+      "debt": 0.1778679639101028,
+      "deposits": 0.02311058156192303,
+      "otherAssets": 4.640414317691466e-06,
+      "listedStocks": 0.02509504370391369,
+      "privateStocks": 0.009838602505624294,
+      "indirectListedStocks": 1.084908763004933e-05,
+      "indirectPrivateStocks": 7.125876436475664e-05,
+      "averageNetWealth": 0.008283492177724838
+    },
+    {
+      "year": 2022,
+      "class": 1,
+      "population": 11813919,
+      "realEstateNet": -0.05065145716071129,
+      "debt": 0.1865698993206024,
+      "deposits": 0.03704584762454033,
+      "otherAssets": 6.501162260974525e-06,
+      "listedStocks": 0.02766346000134945,
+      "privateStocks": 0.01000248081982136,
+      "indirectListedStocks": 1.66816171258688e-05,
+      "indirectPrivateStocks": 8.917973173083737e-05,
+      "averageNetWealth": 0.02417269349098206
+    },
+    {
+      "year": 2023,
+      "class": 1,
+      "population": 11777390,
+      "realEstateNet": -0.05265640467405319,
+      "debt": 0.1982216089963913,
+      "deposits": 0.05702925473451614,
+      "otherAssets": 9.01058956515044e-06,
+      "listedStocks": 0.02974924445152283,
+      "privateStocks": 0.01061744429171085,
+      "indirectListedStocks": 1.666788921284024e-05,
+      "indirectPrivateStocks": 9.971026156563312e-05,
+      "averageNetWealth": 0.04486492648720741
+    },
+    {
+      "year": 2004,
+      "class": 2,
+      "population": 9053432,
+      "realEstateNet": 2.480359315872192,
+      "debt": 0.2321009784936905,
+      "deposits": 0.4470498561859131,
+      "otherAssets": 0.0,
+      "listedStocks": 0.2363317161798477,
+      "privateStocks": 0.1847136169672012,
+      "indirectListedStocks": 0.0002543588634580374,
+      "indirectPrivateStocks": 0.0006057788268662989,
+      "averageNetWealth": 3.34931468963623
+    },
+    {
+      "year": 2005,
+      "class": 2,
+      "population": 9133170,
+      "realEstateNet": 2.494468688964844,
+      "debt": 0.2695777416229248,
+      "deposits": 0.4638285934925079,
+      "otherAssets": 0.0,
+      "listedStocks": 0.2221469581127167,
+      "privateStocks": 0.1798332035541534,
+      "indirectListedStocks": 0.0002671813126653433,
+      "indirectPrivateStocks": 0.0006519633461721241,
+      "averageNetWealth": 3.361196517944336
+    },
+    {
+      "year": 2006,
+      "class": 2,
+      "population": 9196434,
+      "realEstateNet": 2.540008544921875,
+      "debt": 0.3038327693939209,
+      "deposits": 0.5131760239601135,
+      "otherAssets": 0.0,
+      "listedStocks": 0.2213638424873352,
+      "privateStocks": 0.1799549907445908,
+      "indirectListedStocks": 0.0002443363191559911,
+      "indirectPrivateStocks": 0.0006908044451847672,
+      "averageNetWealth": 3.455438613891602
+    },
+    {
+      "year": 2007,
+      "class": 2,
+      "population": 9248422,
+      "realEstateNet": 2.596551179885864,
+      "debt": 0.3285138309001923,
+      "deposits": 0.5971318483352661,
+      "otherAssets": 0.002592302393168211,
+      "listedStocks": 0.274800568819046,
+      "privateStocks": 0.1772119849920273,
+      "indirectListedStocks": 0.0003015739202965051,
+      "indirectPrivateStocks": 0.0007415930740535259,
+      "averageNetWealth": 3.649331092834473
+    },
+    {
+      "year": 2008,
+      "class": 2,
+      "population": 9296742,
+      "realEstateNet": 2.572395801544189,
+      "debt": 0.3356578350067139,
+      "deposits": 0.634962260723114,
+      "otherAssets": 0.001728648319840431,
+      "listedStocks": 0.2378414273262024,
+      "privateStocks": 0.1686014831066132,
+      "indirectListedStocks": 0.0003294781490694731,
+      "indirectPrivateStocks": 0.0007465320522896945,
+      "averageNetWealth": 3.616605520248413
+    },
+    {
+      "year": 2009,
+      "class": 2,
+      "population": 9320157,
+      "realEstateNet": 2.637195825576782,
+      "debt": 0.3489222526550293,
+      "deposits": 0.6853840947151184,
+      "otherAssets": 0.001777118188329041,
+      "listedStocks": 0.2356759458780289,
+      "privateStocks": 0.1683245748281479,
+      "indirectListedStocks": 0.0003043200995307416,
+      "indirectPrivateStocks": 0.0008217691793106496,
+      "averageNetWealth": 3.729483604431152
+    },
+    {
+      "year": 2010,
+      "class": 2,
+      "population": 9328992,
+      "realEstateNet": 2.862310409545898,
+      "debt": 0.3576627671718597,
+      "deposits": 0.660026490688324,
+      "otherAssets": 0.001165423076599836,
+      "listedStocks": 0.2669463753700256,
+      "privateStocks": 0.1780859529972076,
+      "indirectListedStocks": 0.0003550584951881319,
+      "indirectPrivateStocks": 0.0009027685737237334,
+      "averageNetWealth": 3.969792366027832
+    },
+    {
+      "year": 2011,
+      "class": 2,
+      "population": 9351817,
+      "realEstateNet": 3.05040168762207,
+      "debt": 0.3648301661014557,
+      "deposits": 0.7126684188842773,
+      "otherAssets": 0.0008284233626909554,
+      "listedStocks": 0.2612205445766449,
+      "privateStocks": 0.179708331823349,
+      "indirectListedStocks": 0.0003944927884731442,
+      "indirectPrivateStocks": 0.0009981925832107663,
+      "averageNetWealth": 4.206220149993896
+    },
+    {
+      "year": 2012,
+      "class": 2,
+      "population": 9385270,
+      "realEstateNet": 3.408252000808716,
+      "debt": 0.367900550365448,
+      "deposits": 0.7735613584518433,
+      "otherAssets": 0.0004508040437940508,
+      "listedStocks": 0.238647922873497,
+      "privateStocks": 0.1825890392065048,
+      "indirectListedStocks": 0.000425660313339904,
+      "indirectPrivateStocks": 0.0011724365176633,
+      "averageNetWealth": 4.605099201202393
+    },
+    {
+      "year": 2013,
+      "class": 2,
+      "population": 9399025,
+      "realEstateNet": 3.729047775268555,
+      "debt": 0.3809851408004761,
+      "deposits": 0.861233651638031,
+      "otherAssets": 0.0004719935823231936,
+      "listedStocks": 0.2480231672525406,
+      "privateStocks": 0.1891595721244812,
+      "indirectListedStocks": 0.0004944861866533756,
+      "indirectPrivateStocks": 0.001423418871127069,
+      "averageNetWealth": 5.029853820800781
+    },
+    {
+      "year": 2014,
+      "class": 2,
+      "population": 9423378,
+      "realEstateNet": 3.970818042755127,
+      "debt": 0.3869087100028992,
+      "deposits": 0.9010782837867737,
+      "otherAssets": 0.0003633001470007002,
+      "listedStocks": 0.2727766335010529,
+      "privateStocks": 0.1942996680736542,
+      "indirectListedStocks": 0.0005642060423269868,
+      "indirectPrivateStocks": 0.001686524366959929,
+      "averageNetWealth": 5.341586589813232
+    },
+    {
+      "year": 2015,
+      "class": 2,
+      "population": 9453124,
+      "realEstateNet": 4.096884250640869,
+      "debt": 0.3942285478115082,
+      "deposits": 0.9747027158737183,
+      "otherAssets": 0.0003802506253123283,
+      "listedStocks": 0.2483109682798386,
+      "privateStocks": 0.2008965015411377,
+      "indirectListedStocks": 0.0006222008378244936,
+      "indirectPrivateStocks": 0.001978005282580853,
+      "averageNetWealth": 5.523775100708008
+    },
+    {
+      "year": 2016,
+      "class": 2,
+      "population": 9472754,
+      "realEstateNet": 4.129765033721924,
+      "debt": 0.3965437114238739,
+      "deposits": 0.9722110629081726,
+      "otherAssets": 0.0003244096005801111,
+      "listedStocks": 0.2569951117038727,
+      "privateStocks": 0.2024821043014526,
+      "indirectListedStocks": 0.0006596061866730452,
+      "indirectPrivateStocks": 0.002249103970825672,
+      "averageNetWealth": 5.564686298370361
+    },
+    {
+      "year": 2017,
+      "class": 2,
+      "population": 9484177,
+      "realEstateNet": 4.257479667663574,
+      "debt": 0.4071744680404663,
+      "deposits": 0.9736440181732178,
+      "otherAssets": 0.0001318456197623163,
+      "listedStocks": 0.2702634334564209,
+      "privateStocks": 0.2066633403301239,
+      "indirectListedStocks": 0.0007023900980129838,
+      "indirectPrivateStocks": 0.002553865080699325,
+      "averageNetWealth": 5.711438655853271
+    },
+    {
+      "year": 2018,
+      "class": 2,
+      "population": 9488788,
+      "realEstateNet": 4.258608818054199,
+      "debt": 0.4166343510150909,
+      "deposits": 0.9687451720237732,
+      "otherAssets": 0.000114253860374447,
+      "listedStocks": 0.2885828912258148,
+      "privateStocks": 0.2044813930988312,
+      "indirectListedStocks": 0.0007181724067777395,
+      "indirectPrivateStocks": 0.002778778551146388,
+      "averageNetWealth": 5.724029541015625
+    },
+    {
+      "year": 2019,
+      "class": 2,
+      "population": 9488607,
+      "realEstateNet": 4.399341106414795,
+      "debt": 0.4343809485435486,
+      "deposits": 0.980430543422699,
+      "otherAssets": 0.0001350324891973287,
+      "listedStocks": 0.2939900457859039,
+      "privateStocks": 0.2047813385725021,
+      "indirectListedStocks": 0.0007211407064460218,
+      "indirectPrivateStocks": 0.00309433788061142,
+      "averageNetWealth": 5.882493495941162
+    },
+    {
+      "year": 2020,
+      "class": 2,
+      "population": 9484865,
+      "realEstateNet": 4.593811511993408,
+      "debt": 0.4668159484863281,
+      "deposits": 1.082589745521545,
+      "otherAssets": 0.0001901563809951767,
+      "listedStocks": 0.3380936086177826,
+      "privateStocks": 0.2152130007743835,
+      "indirectListedStocks": 0.000841594475787133,
+      "indirectPrivateStocks": 0.003798848716542125,
+      "averageNetWealth": 6.234538555145264
+    },
+    {
+      "year": 2021,
+      "class": 2,
+      "population": 9477393,
+      "realEstateNet": 4.91425609588623,
+      "debt": 0.508237361907959,
+      "deposits": 1.139884471893311,
+      "otherAssets": 0.0003010532818734646,
+      "listedStocks": 0.478789359331131,
+      "privateStocks": 0.2233000546693802,
+      "indirectListedStocks": 0.001051346422173083,
+      "indirectPrivateStocks": 0.004681034479290247,
+      "averageNetWealth": 6.762263298034668
+    },
+    {
+      "year": 2022,
+      "class": 2,
+      "population": 9451135,
+      "realEstateNet": 4.994823455810547,
+      "debt": 0.5286200642585754,
+      "deposits": 1.146462321281433,
+      "otherAssets": 0.0005573448725044727,
+      "listedStocks": 0.4650673270225525,
+      "privateStocks": 0.2184335291385651,
+      "indirectListedStocks": 0.001155661419034004,
+      "indirectPrivateStocks": 0.005125861614942551,
+      "averageNetWealth": 6.831625461578369
+    },
+    {
+      "year": 2023,
+      "class": 2,
+      "population": 9421912,
+      "realEstateNet": 5.206023216247559,
+      "debt": 0.5462778806686401,
+      "deposits": 1.112565398216248,
+      "otherAssets": 0.0006705144187435508,
+      "listedStocks": 0.5054076910018921,
+      "privateStocks": 0.2143638581037521,
+      "indirectListedStocks": 0.001222117338329554,
+      "indirectPrivateStocks": 0.005660391412675381,
+      "averageNetWealth": 7.045913219451904
+    },
+    {
+      "year": 2004,
+      "class": 3,
+      "population": 2037020,
+      "realEstateNet": 15.54173278808594,
+      "debt": 0.2998596727848053,
+      "deposits": 1.841090679168701,
+      "otherAssets": 0.0,
+      "listedStocks": 1.162682890892029,
+      "privateStocks": 1.014655232429504,
+      "indirectListedStocks": 0.008345520123839378,
+      "indirectPrivateStocks": 0.01438810303807259,
+      "averageNetWealth": 19.58289527893066
+    },
+    {
+      "year": 2005,
+      "class": 3,
+      "population": 2054964,
+      "realEstateNet": 15.29300880432129,
+      "debt": 0.3435556888580322,
+      "deposits": 1.950957775115967,
+      "otherAssets": 0.0,
+      "listedStocks": 1.080310940742493,
+      "privateStocks": 0.9996417760848999,
+      "indirectListedStocks": 0.008547995239496231,
+      "indirectPrivateStocks": 0.01630125194787979,
+      "averageNetWealth": 19.34876823425293
+    },
+    {
+      "year": 2006,
+      "class": 3,
+      "population": 2069199,
+      "realEstateNet": 15.5229606628418,
+      "debt": 0.3985606729984283,
+      "deposits": 2.114571809768677,
+      "otherAssets": 0.0,
+      "listedStocks": 1.089221835136414,
+      "privateStocks": 1.010434627532959,
+      "indirectListedStocks": 0.008991757407784462,
+      "indirectPrivateStocks": 0.01839453168213367,
+      "averageNetWealth": 19.76457595825195
+    },
+    {
+      "year": 2007,
+      "class": 3,
+      "population": 2080895,
+      "realEstateNet": 15.5350341796875,
+      "debt": 0.4518758654594421,
+      "deposits": 2.542448282241821,
+      "otherAssets": 0.01627380214631557,
+      "listedStocks": 1.501889944076538,
+      "privateStocks": 1.000800251960754,
+      "indirectListedStocks": 0.009602746926248074,
+      "indirectPrivateStocks": 0.01970039308071136,
+      "averageNetWealth": 20.6257495880127
+    },
+    {
+      "year": 2008,
+      "class": 3,
+      "population": 2091765,
+      "realEstateNet": 15.11771583557129,
+      "debt": 0.4693135917186737,
+      "deposits": 2.717614889144897,
+      "otherAssets": 0.009636113420128822,
+      "listedStocks": 1.151634812355042,
+      "privateStocks": 0.9546553492546082,
+      "indirectListedStocks": 0.009701267816126347,
+      "indirectPrivateStocks": 0.02014580927789211,
+      "averageNetWealth": 19.98110389709473
+    },
+    {
+      "year": 2009,
+      "class": 3,
+      "population": 2097033,
+      "realEstateNet": 15.10281181335449,
+      "debt": 0.4957458674907684,
+      "deposits": 3.607261180877686,
+      "otherAssets": 0.008913240395486355,
+      "listedStocks": 1.11022937297821,
+      "privateStocks": 0.9582098722457886,
+      "indirectListedStocks": 0.009340627118945122,
+      "indirectPrivateStocks": 0.02145003341138363,
+      "averageNetWealth": 20.81821632385254
+    },
+    {
+      "year": 2010,
+      "class": 3,
+      "population": 2099024,
+      "realEstateNet": 16.12431335449219,
+      "debt": 0.559510350227356,
+      "deposits": 4.330239295959473,
+      "otherAssets": 0.005132060032337904,
+      "listedStocks": 1.310369729995728,
+      "privateStocks": 1.0129314661026,
+      "indirectListedStocks": 0.01098878867924213,
+      "indirectPrivateStocks": 0.02458476088941097,
+      "averageNetWealth": 22.81855964660645
+    },
+    {
+      "year": 2011,
+      "class": 3,
+      "population": 2104160,
+      "realEstateNet": 17.13609313964844,
+      "debt": 0.5860393643379211,
+      "deposits": 4.348080158233643,
+      "otherAssets": 0.004238534718751907,
+      "listedStocks": 1.271633863449097,
+      "privateStocks": 1.017588019371033,
+      "indirectListedStocks": 0.01274474523961544,
+      "indirectPrivateStocks": 0.02703980915248394,
+      "averageNetWealth": 23.81741905212402
+    },
+    {
+      "year": 2012,
+      "class": 3,
+      "population": 2111684,
+      "realEstateNet": 19.54927444458008,
+      "debt": 0.6224560141563416,
+      "deposits": 4.201171875,
+      "otherAssets": 0.003419214161112905,
+      "listedStocks": 1.084454894065857,
+      "privateStocks": 1.027459383010864,
+      "indirectListedStocks": 0.01351879257708788,
+      "indirectPrivateStocks": 0.03117040358483791,
+      "averageNetWealth": 25.91046905517578
+    },
+    {
+      "year": 2013,
+      "class": 3,
+      "population": 2114777,
+      "realEstateNet": 21.36405372619629,
+      "debt": 0.6565506458282471,
+      "deposits": 4.499440670013428,
+      "otherAssets": 0.003603010671213269,
+      "listedStocks": 1.142936587333679,
+      "privateStocks": 1.061658978462219,
+      "indirectListedStocks": 0.01648940704762936,
+      "indirectPrivateStocks": 0.03650352358818054,
+      "averageNetWealth": 28.12468528747559
+    },
+    {
+      "year": 2014,
+      "class": 3,
+      "population": 2120260,
+      "realEstateNet": 22.90928840637207,
+      "debt": 0.6808350086212158,
+      "deposits": 4.527389526367188,
+      "otherAssets": 0.002895010635256767,
+      "listedStocks": 1.273788928985596,
+      "privateStocks": 1.08608615398407,
+      "indirectListedStocks": 0.01919950731098652,
+      "indirectPrivateStocks": 0.04202838614583015,
+      "averageNetWealth": 29.86067581176758
+    },
+    {
+      "year": 2015,
+      "class": 3,
+      "population": 2126952,
+      "realEstateNet": 23.57160949707031,
+      "debt": 0.6834757328033447,
+      "deposits": 4.875970840454102,
+      "otherAssets": 0.003233174793422222,
+      "listedStocks": 1.12157666683197,
+      "privateStocks": 1.119866847991943,
+      "indirectListedStocks": 0.02010451443493366,
+      "indirectPrivateStocks": 0.04775872081518173,
+      "averageNetWealth": 30.7601203918457
+    },
+    {
+      "year": 2016,
+      "class": 3,
+      "population": 2131371,
+      "realEstateNet": 23.27203178405762,
+      "debt": 0.6759681105613708,
+      "deposits": 5.183273315429688,
+      "otherAssets": 0.00269463611766696,
+      "listedStocks": 1.154259920120239,
+      "privateStocks": 1.124618291854858,
+      "indirectListedStocks": 0.0213757511228323,
+      "indirectPrivateStocks": 0.05111290886998177,
+      "averageNetWealth": 30.80936622619629
+    },
+    {
+      "year": 2017,
+      "class": 3,
+      "population": 2133937,
+      "realEstateNet": 23.84800148010254,
+      "debt": 0.6754348278045654,
+      "deposits": 5.335916519165039,
+      "otherAssets": 0.001348844380117953,
+      "listedStocks": 1.208265423774719,
+      "privateStocks": 1.143928647041321,
+      "indirectListedStocks": 0.02214882522821426,
+      "indirectPrivateStocks": 0.05786214768886566,
+      "averageNetWealth": 31.61747169494629
+    },
+    {
+      "year": 2018,
+      "class": 3,
+      "population": 2134976,
+      "realEstateNet": 24.07096672058105,
+      "debt": 0.6973410844802856,
+      "deposits": 4.899209976196289,
+      "otherAssets": 0.001012120163068175,
+      "listedStocks": 1.267401337623596,
+      "privateStocks": 1.160449743270874,
+      "indirectListedStocks": 0.02388076484203339,
+      "indirectPrivateStocks": 0.06258589774370193,
+      "averageNetWealth": 31.48550605773926
+    },
+    {
+      "year": 2019,
+      "class": 3,
+      "population": 2134936,
+      "realEstateNet": 24.81236839294434,
+      "debt": 0.7206525802612305,
+      "deposits": 4.721566677093506,
+      "otherAssets": 0.001055911183357239,
+      "listedStocks": 1.275848031044006,
+      "privateStocks": 1.188000321388245,
+      "indirectListedStocks": 0.0246139969676733,
+      "indirectPrivateStocks": 0.07049885392189026,
+      "averageNetWealth": 32.09395217895508
+    },
+    {
+      "year": 2020,
+      "class": 3,
+      "population": 2134092,
+      "realEstateNet": 25.50734901428223,
+      "debt": 0.7538098096847534,
+      "deposits": 5.550364971160889,
+      "otherAssets": 0.001299268798902631,
+      "listedStocks": 1.451343536376953,
+      "privateStocks": 1.24265193939209,
+      "indirectListedStocks": 0.02703019604086876,
+      "indirectPrivateStocks": 0.08685515075922012,
+      "averageNetWealth": 33.86689376831055
+    },
+    {
+      "year": 2021,
+      "class": 3,
+      "population": 2132412,
+      "realEstateNet": 26.67155456542969,
+      "debt": 0.7795159220695496,
+      "deposits": 6.157767295837402,
+      "otherAssets": 0.001865080674178898,
+      "listedStocks": 2.00818657875061,
+      "privateStocks": 1.290874242782593,
+      "indirectListedStocks": 0.03220928460359573,
+      "indirectPrivateStocks": 0.1017874851822853,
+      "averageNetWealth": 36.26424407958984
+    },
+    {
+      "year": 2022,
+      "class": 3,
+      "population": 2126504,
+      "realEstateNet": 27.51677131652832,
+      "debt": 0.7904192805290222,
+      "deposits": 5.377965450286865,
+      "otherAssets": 0.002886449685320258,
+      "listedStocks": 1.812699317932129,
+      "privateStocks": 1.301419258117676,
+      "indirectListedStocks": 0.03369696065783501,
+      "indirectPrivateStocks": 0.1111293286085129,
+      "averageNetWealth": 36.15656661987305
+    },
+    {
+      "year": 2023,
+      "class": 3,
+      "population": 2119928,
+      "realEstateNet": 28.93970680236816,
+      "debt": 0.8213000297546387,
+      "deposits": 4.314207553863525,
+      "otherAssets": 0.003928284160792828,
+      "listedStocks": 2.015888214111328,
+      "privateStocks": 1.323658347129822,
+      "indirectListedStocks": 0.03643939271569252,
+      "indirectPrivateStocks": 0.1209241077303886,
+      "averageNetWealth": 36.75475311279297
+    },
+    {
+      "year": 2004,
+      "class": 4,
+      "population": 203704,
+      "realEstateNet": 59.99290466308594,
+      "debt": 0.7258834838867188,
+      "deposits": 2.845031023025513,
+      "otherAssets": 0.0,
+      "listedStocks": 6.162212371826172,
+      "privateStocks": 5.892066478729248,
+      "indirectListedStocks": 0.2420802414417267,
+      "indirectPrivateStocks": 0.3604172468185425,
+      "averageNetWealth": 75.49471282958984
+    },
+    {
+      "year": 2005,
+      "class": 4,
+      "population": 205496,
+      "realEstateNet": 58.64636993408203,
+      "debt": 0.831876277923584,
+      "deposits": 3.105148077011108,
+      "otherAssets": 0.0,
+      "listedStocks": 5.598927974700928,
+      "privateStocks": 5.90951681137085,
+      "indirectListedStocks": 0.2695362865924835,
+      "indirectPrivateStocks": 0.3766064643859863,
+      "averageNetWealth": 73.9061050415039
+    },
+    {
+      "year": 2006,
+      "class": 4,
+      "population": 206920,
+      "realEstateNet": 58.93123245239258,
+      "debt": 0.9571969509124756,
+      "deposits": 3.601307153701782,
+      "otherAssets": 0.0,
+      "listedStocks": 5.636422634124756,
+      "privateStocks": 6.173905372619629,
+      "indirectListedStocks": 0.2805529236793518,
+      "indirectPrivateStocks": 0.4372697770595551,
+      "averageNetWealth": 75.0606918334961
+    },
+    {
+      "year": 2007,
+      "class": 4,
+      "population": 208089,
+      "realEstateNet": 58.53305816650391,
+      "debt": 1.127960205078125,
+      "deposits": 4.508468627929688,
+      "otherAssets": 0.05030810460448265,
+      "listedStocks": 8.508611679077148,
+      "privateStocks": 6.361507892608643,
+      "indirectListedStocks": 0.3658885359764099,
+      "indirectPrivateStocks": 0.4893858432769775,
+      "averageNetWealth": 78.81723022460938
+    },
+    {
+      "year": 2008,
+      "class": 4,
+      "population": 209176,
+      "realEstateNet": 56.46703338623047,
+      "debt": 1.123168110847473,
+      "deposits": 4.87205171585083,
+      "otherAssets": 0.03303931653499603,
+      "listedStocks": 5.668774127960205,
+      "privateStocks": 6.064435958862305,
+      "indirectListedStocks": 0.3049154579639435,
+      "indirectPrivateStocks": 0.4714584052562714,
+      "averageNetWealth": 73.88170623779297
+    },
+    {
+      "year": 2009,
+      "class": 4,
+      "population": 209704,
+      "realEstateNet": 56.87607574462891,
+      "debt": 1.172065258026123,
+      "deposits": 6.655139446258545,
+      "otherAssets": 0.03506457060575485,
+      "listedStocks": 5.446563243865967,
+      "privateStocks": 6.245275497436523,
+      "indirectListedStocks": 0.2919797599315643,
+      "indirectPrivateStocks": 0.519243061542511,
+      "averageNetWealth": 76.06934356689453
+    },
+    {
+      "year": 2010,
+      "class": 4,
+      "population": 209903,
+      "realEstateNet": 60.54970169067383,
+      "debt": 1.366213321685791,
+      "deposits": 9.277235984802246,
+      "otherAssets": 0.02325784042477608,
+      "listedStocks": 6.544119358062744,
+      "privateStocks": 6.593317031860352,
+      "indirectListedStocks": 0.3835998773574829,
+      "indirectPrivateStocks": 0.5834882855415344,
+      "averageNetWealth": 83.95471954345703
+    },
+    {
+      "year": 2011,
+      "class": 4,
+      "population": 210416,
+      "realEstateNet": 64.94393157958984,
+      "debt": 1.479177474975586,
+      "deposits": 8.835064888000488,
+      "otherAssets": 0.02274871431291103,
+      "listedStocks": 6.268026351928711,
+      "privateStocks": 6.844854354858398,
+      "indirectListedStocks": 0.4246625900268555,
+      "indirectPrivateStocks": 0.6413457989692688,
+      "averageNetWealth": 87.98063659667969
+    },
+    {
+      "year": 2012,
+      "class": 4,
+      "population": 211169,
+      "realEstateNet": 75.56922149658203,
+      "debt": 1.633456587791443,
+      "deposits": 7.784021854400635,
+      "otherAssets": 0.02206823043525219,
+      "listedStocks": 5.188310623168945,
+      "privateStocks": 7.088455200195313,
+      "indirectListedStocks": 0.4352971911430359,
+      "indirectPrivateStocks": 0.7333188652992249,
+      "averageNetWealth": 96.82068634033203
+    },
+    {
+      "year": 2013,
+      "class": 4,
+      "population": 211480,
+      "realEstateNet": 83.94721221923828,
+      "debt": 1.749551177024841,
+      "deposits": 7.971189022064209,
+      "otherAssets": 0.01977184973657131,
+      "listedStocks": 5.547831535339355,
+      "privateStocks": 7.558819770812988,
+      "indirectListedStocks": 0.5212187767028809,
+      "indirectPrivateStocks": 0.8409367799758911,
+      "averageNetWealth": 106.406982421875
+    },
+    {
+      "year": 2014,
+      "class": 4,
+      "population": 212027,
+      "realEstateNet": 90.52489471435547,
+      "debt": 1.855289101600647,
+      "deposits": 7.818217754364014,
+      "otherAssets": 0.01789630949497223,
+      "listedStocks": 6.196765899658203,
+      "privateStocks": 7.683764457702637,
+      "indirectListedStocks": 0.6292205452919006,
+      "indirectPrivateStocks": 0.9353737235069275,
+      "averageNetWealth": 113.8061370849609
+    },
+    {
+      "year": 2015,
+      "class": 4,
+      "population": 212696,
+      "realEstateNet": 93.37486267089844,
+      "debt": 1.834535717964172,
+      "deposits": 8.568049430847168,
+      "otherAssets": 0.01923047006130219,
+      "listedStocks": 5.379419803619385,
+      "privateStocks": 8.035477638244629,
+      "indirectListedStocks": 0.631134033203125,
+      "indirectPrivateStocks": 1.015462279319763,
+      "averageNetWealth": 117.0236358642578
+    },
+    {
+      "year": 2016,
+      "class": 4,
+      "population": 213136,
+      "realEstateNet": 91.35874938964844,
+      "debt": 1.805651426315308,
+      "deposits": 9.460616111755371,
+      "otherAssets": 0.01523415558040142,
+      "listedStocks": 5.429356098175049,
+      "privateStocks": 8.15540599822998,
+      "indirectListedStocks": 0.6467388868331909,
+      "indirectPrivateStocks": 1.080938458442688,
+      "averageNetWealth": 116.1470413208008
+    },
+    {
+      "year": 2017,
+      "class": 4,
+      "population": 213395,
+      "realEstateNet": 92.17928314208984,
+      "debt": 1.783924221992493,
+      "deposits": 10.16088199615479,
+      "otherAssets": 0.009266380220651627,
+      "listedStocks": 5.806828022003174,
+      "privateStocks": 8.484654426574707,
+      "indirectListedStocks": 0.7237254977226257,
+      "indirectPrivateStocks": 1.218985915184021,
+      "averageNetWealth": 118.583625793457
+    },
+    {
+      "year": 2018,
+      "class": 4,
+      "population": 213497,
+      "realEstateNet": 92.62007904052734,
+      "debt": 1.803905606269836,
+      "deposits": 9.854633331298828,
+      "otherAssets": 0.01027110684663057,
+      "listedStocks": 6.037643432617188,
+      "privateStocks": 8.708941459655762,
+      "indirectListedStocks": 0.7611880898475647,
+      "indirectPrivateStocks": 1.320613145828247,
+      "averageNetWealth": 119.3133697509766
+    },
+    {
+      "year": 2019,
+      "class": 4,
+      "population": 213495,
+      "realEstateNet": 94.55934143066406,
+      "debt": 1.850149154663086,
+      "deposits": 10.57927799224854,
+      "otherAssets": 0.01419719308614731,
+      "listedStocks": 6.080989360809326,
+      "privateStocks": 9.161054611206055,
+      "indirectListedStocks": 0.7857913374900818,
+      "indirectPrivateStocks": 1.464554190635681,
+      "averageNetWealth": 122.6452102661133
+    },
+    {
+      "year": 2020,
+      "class": 4,
+      "population": 213409,
+      "realEstateNet": 96.1700668334961,
+      "debt": 1.880658268928528,
+      "deposits": 12.97827911376953,
+      "otherAssets": 0.01235853508114815,
+      "listedStocks": 6.878509998321533,
+      "privateStocks": 9.56987190246582,
+      "indirectListedStocks": 0.8619288802146912,
+      "indirectPrivateStocks": 1.777708888053894,
+      "averageNetWealth": 128.2487182617188
+    },
+    {
+      "year": 2021,
+      "class": 4,
+      "population": 213241,
+      "realEstateNet": 98.0505142211914,
+      "debt": 1.81977641582489,
+      "deposits": 15.7924976348877,
+      "otherAssets": 0.01894625276327133,
+      "listedStocks": 9.404452323913574,
+      "privateStocks": 10.01458072662354,
+      "indirectListedStocks": 1.038177609443665,
+      "indirectPrivateStocks": 2.065606594085693,
+      "averageNetWealth": 136.3847808837891
+    },
+    {
+      "year": 2022,
+      "class": 4,
+      "population": 212651,
+      "realEstateNet": 102.2479248046875,
+      "debt": 1.792683362960815,
+      "deposits": 13.35128116607666,
+      "otherAssets": 0.02634332329034805,
+      "listedStocks": 8.040921211242676,
+      "privateStocks": 10.5254373550415,
+      "indirectListedStocks": 1.077357411384583,
+      "indirectPrivateStocks": 2.327167510986328,
+      "averageNetWealth": 137.596435546875
+    },
+    {
+      "year": 2023,
+      "class": 4,
+      "population": 211995,
+      "realEstateNet": 106.8378677368164,
+      "debt": 1.834499716758728,
+      "deposits": 12.70236015319824,
+      "otherAssets": 0.02901635132730007,
+      "listedStocks": 8.996481895446777,
+      "privateStocks": 11.15026092529297,
+      "indirectListedStocks": 1.222473740577698,
+      "indirectPrivateStocks": 2.512709140777588,
+      "averageNetWealth": 143.451171875
+    },
+    {
+      "year": 2004,
+      "class": 5,
+      "population": 20371,
+      "realEstateNet": 179.2796325683594,
+      "debt": 1.828506350517273,
+      "deposits": 5.919442176818848,
+      "otherAssets": 0.0,
+      "listedStocks": 41.44798278808594,
+      "privateStocks": 34.34181594848633,
+      "indirectListedStocks": 4.840421199798584,
+      "indirectPrivateStocks": 5.455234527587891,
+      "averageNetWealth": 271.2845458984375
+    },
+    {
+      "year": 2005,
+      "class": 5,
+      "population": 20551,
+      "realEstateNet": 178.3143615722656,
+      "debt": 2.241240739822388,
+      "deposits": 5.800652980804443,
+      "otherAssets": 0.0,
+      "listedStocks": 39.47958755493164,
+      "privateStocks": 35.7694206237793,
+      "indirectListedStocks": 5.58751392364502,
+      "indirectPrivateStocks": 6.355941295623779,
+      "averageNetWealth": 271.3074645996094
+    },
+    {
+      "year": 2006,
+      "class": 5,
+      "population": 20692,
+      "realEstateNet": 178.5699768066406,
+      "debt": 2.646426677703857,
+      "deposits": 7.078585624694824,
+      "otherAssets": 0.0,
+      "listedStocks": 40.10196304321289,
+      "privateStocks": 40.25197219848633,
+      "indirectListedStocks": 5.677768230438232,
+      "indirectPrivateStocks": 7.727226734161377,
+      "averageNetWealth": 279.4075012207031
+    },
+    {
+      "year": 2007,
+      "class": 5,
+      "population": 20811,
+      "realEstateNet": 177.6328125,
+      "debt": 3.0450439453125,
+      "deposits": 8.023842811584473,
+      "otherAssets": 0.1463860124349594,
+      "listedStocks": 62.90796661376953,
+      "privateStocks": 42.38122177124023,
+      "indirectListedStocks": 8.815799713134766,
+      "indirectPrivateStocks": 8.321459770202637,
+      "averageNetWealth": 308.2294921875
+    },
+    {
+      "year": 2008,
+      "class": 5,
+      "population": 20920,
+      "realEstateNet": 172.7111968994141,
+      "debt": 3.115884304046631,
+      "deposits": 8.906004905700684,
+      "otherAssets": 0.08349286019802094,
+      "listedStocks": 39.09461975097656,
+      "privateStocks": 39.23915863037109,
+      "indirectListedStocks": 6.669724464416504,
+      "indirectPrivateStocks": 7.90813684463501,
+      "averageNetWealth": 274.6123352050781
+    },
+    {
+      "year": 2009,
+      "class": 5,
+      "population": 20972,
+      "realEstateNet": 177.5513305664063,
+      "debt": 3.363032102584839,
+      "deposits": 10.00271129608154,
+      "otherAssets": 0.1476026028394699,
+      "listedStocks": 37.67360687255859,
+      "privateStocks": 43.92732620239258,
+      "indirectListedStocks": 6.55297327041626,
+      "indirectPrivateStocks": 8.847071647644043,
+      "averageNetWealth": 284.70263671875
+    },
+    {
+      "year": 2010,
+      "class": 5,
+      "population": 20992,
+      "realEstateNet": 204.8508911132813,
+      "debt": 3.930510997772217,
+      "deposits": 8.284616470336914,
+      "otherAssets": 0.1285543739795685,
+      "listedStocks": 45.12075805664063,
+      "privateStocks": 46.88234710693359,
+      "indirectListedStocks": 8.142844200134277,
+      "indirectPrivateStocks": 9.726043701171875,
+      "averageNetWealth": 323.1360473632813
+    },
+    {
+      "year": 2011,
+      "class": 5,
+      "population": 21041,
+      "realEstateNet": 224.7672271728516,
+      "debt": 4.112694263458252,
+      "deposits": 9.912436485290527,
+      "otherAssets": 0.1126763597130775,
+      "listedStocks": 43.62232971191406,
+      "privateStocks": 46.88538360595703,
+      "indirectListedStocks": 8.543441772460938,
+      "indirectPrivateStocks": 10.13740730285645,
+      "averageNetWealth": 343.9808959960938
+    },
+    {
+      "year": 2012,
+      "class": 5,
+      "population": 21116,
+      "realEstateNet": 264.5023193359375,
+      "debt": 4.466240406036377,
+      "deposits": 10.39771366119385,
+      "otherAssets": 0.1086755245923996,
+      "listedStocks": 36.7161750793457,
+      "privateStocks": 47.46560287475586,
+      "indirectListedStocks": 8.487737655639648,
+      "indirectPrivateStocks": 10.50425052642822,
+      "averageNetWealth": 378.1824645996094
+    },
+    {
+      "year": 2013,
+      "class": 5,
+      "population": 21148,
+      "realEstateNet": 298.1614685058594,
+      "debt": 4.795162200927734,
+      "deposits": 10.94647598266602,
+      "otherAssets": 0.1100673601031303,
+      "listedStocks": 40.31698608398438,
+      "privateStocks": 51.05733108520508,
+      "indirectListedStocks": 10.17849826812744,
+      "indirectPrivateStocks": 11.95049095153809,
+      "averageNetWealth": 422.7213134765625
+    },
+    {
+      "year": 2014,
+      "class": 5,
+      "population": 21204,
+      "realEstateNet": 316.0251159667969,
+      "debt": 4.974437713623047,
+      "deposits": 11.48733329772949,
+      "otherAssets": 0.104067474603653,
+      "listedStocks": 44.45978546142578,
+      "privateStocks": 52.30682754516602,
+      "indirectListedStocks": 12.23085784912109,
+      "indirectPrivateStocks": 12.73381423950195,
+      "averageNetWealth": 449.3477783203125
+    },
+    {
+      "year": 2015,
+      "class": 5,
+      "population": 21271,
+      "realEstateNet": 331.4497375488281,
+      "debt": 4.930445671081543,
+      "deposits": 13.02073287963867,
+      "otherAssets": 0.09150312095880508,
+      "listedStocks": 38.94212341308594,
+      "privateStocks": 54.94302749633789,
+      "indirectListedStocks": 12.33881568908691,
+      "indirectPrivateStocks": 13.58347702026367,
+      "averageNetWealth": 464.3694152832031
+    },
+    {
+      "year": 2016,
+      "class": 5,
+      "population": 21316,
+      "realEstateNet": 324.1964721679688,
+      "debt": 4.967931270599365,
+      "deposits": 12.52930164337158,
+      "otherAssets": 0.07792365550994873,
+      "listedStocks": 39.89265823364258,
+      "privateStocks": 59.10687637329102,
+      "indirectListedStocks": 13.76011085510254,
+      "indirectPrivateStocks": 15.41292858123779,
+      "averageNetWealth": 464.9762878417969
+    },
+    {
+      "year": 2017,
+      "class": 5,
+      "population": 21340,
+      "realEstateNet": 329.2471923828125,
+      "debt": 4.720714092254639,
+      "deposits": 13.19022083282471,
+      "otherAssets": 0.08744380623102188,
+      "listedStocks": 39.33595275878906,
+      "privateStocks": 62.1677360534668,
+      "indirectListedStocks": 14.11577892303467,
+      "indirectPrivateStocks": 16.74790382385254,
+      "averageNetWealth": 474.8922424316406
+    },
+    {
+      "year": 2018,
+      "class": 5,
+      "population": 21352,
+      "realEstateNet": 327.5027160644531,
+      "debt": 4.580685615539551,
+      "deposits": 15.97305393218994,
+      "otherAssets": 0.09307808429002762,
+      "listedStocks": 40.79050827026367,
+      "privateStocks": 62.62200164794922,
+      "indirectListedStocks": 14.91287326812744,
+      "indirectPrivateStocks": 17.67814826965332,
+      "averageNetWealth": 479.5723876953125
+    },
+    {
+      "year": 2019,
+      "class": 5,
+      "population": 21349,
+      "realEstateNet": 333.0495910644531,
+      "debt": 4.460381031036377,
+      "deposits": 21.36886787414551,
+      "otherAssets": 0.1265164166688919,
+      "listedStocks": 40.40331649780273,
+      "privateStocks": 67.86409759521484,
+      "indirectListedStocks": 14.9918966293335,
+      "indirectPrivateStocks": 19.14000701904297,
+      "averageNetWealth": 496.9443054199219
+    },
+    {
+      "year": 2020,
+      "class": 5,
+      "population": 21343,
+      "realEstateNet": 341.6263427734375,
+      "debt": 4.507678508758545,
+      "deposits": 21.44402694702148,
+      "otherAssets": 0.1124783381819725,
+      "listedStocks": 48.4087028503418,
+      "privateStocks": 72.73690032958984,
+      "indirectListedStocks": 16.0848274230957,
+      "indirectPrivateStocks": 23.13050651550293,
+      "averageNetWealth": 523.5437622070312
+    },
+    {
+      "year": 2021,
+      "class": 5,
+      "population": 21324,
+      "realEstateNet": 344.8475952148438,
+      "debt": 4.273902893066406,
+      "deposits": 19.5466423034668,
+      "otherAssets": 0.09724646061658859,
+      "listedStocks": 63.96628570556641,
+      "privateStocks": 79.25808715820312,
+      "indirectListedStocks": 20.58550834655762,
+      "indirectPrivateStocks": 27.32441902160645,
+      "averageNetWealth": 555.6257934570312
+    },
+    {
+      "year": 2022,
+      "class": 5,
+      "population": 21265,
+      "realEstateNet": 347.4134826660156,
+      "debt": 3.955586671829224,
+      "deposits": 28.76422500610352,
+      "otherAssets": 0.1015810817480087,
+      "listedStocks": 53.37624359130859,
+      "privateStocks": 78.75376892089844,
+      "indirectListedStocks": 19.48163223266602,
+      "indirectPrivateStocks": 28.37779998779297,
+      "averageNetWealth": 556.2687377929688
+    },
+    {
+      "year": 2023,
+      "class": 5,
+      "population": 21200,
+      "realEstateNet": 350.0072631835938,
+      "debt": 3.703606843948364,
+      "deposits": 38.34160995483398,
+      "otherAssets": 0.2166854590177536,
+      "listedStocks": 59.60996627807617,
+      "privateStocks": 88.29108428955078,
+      "indirectListedStocks": 22.74057006835938,
+      "indirectPrivateStocks": 30.61000823974609,
+      "averageNetWealth": 589.8171997070312
+    },
+    {
+      "year": 2004,
+      "class": 6,
+      "population": 2264,
+      "realEstateNet": 532.4925537109375,
+      "debt": 4.040656089782715,
+      "deposits": 23.47849273681641,
+      "otherAssets": 0.0,
+      "listedStocks": 554.9888916015625,
+      "privateStocks": 255.1281280517578,
+      "indirectListedStocks": 137.3706665039063,
+      "indirectPrivateStocks": 106.8732376098633,
+      "averageNetWealth": 1610.331909179688
+    },
+    {
+      "year": 2005,
+      "class": 6,
+      "population": 2283,
+      "realEstateNet": 576.23046875,
+      "debt": 4.584553718566895,
+      "deposits": 22.62783241271973,
+      "otherAssets": 0.0,
+      "listedStocks": 579.466064453125,
+      "privateStocks": 279.6975708007813,
+      "indirectListedStocks": 193.7452850341797,
+      "indirectPrivateStocks": 121.7446060180664,
+      "averageNetWealth": 1773.511840820313
+    },
+    {
+      "year": 2006,
+      "class": 6,
+      "population": 2299,
+      "realEstateNet": 571.1796875,
+      "debt": 4.791385650634766,
+      "deposits": 27.08174324035645,
+      "otherAssets": 0.0,
+      "listedStocks": 549.0902099609375,
+      "privateStocks": 417.4498291015625,
+      "indirectListedStocks": 224.2047119140625,
+      "indirectPrivateStocks": 233.0580291748047,
+      "averageNetWealth": 2022.064208984375
+    },
+    {
+      "year": 2007,
+      "class": 6,
+      "population": 2312,
+      "realEstateNet": 533.7898559570312,
+      "debt": 5.530978202819824,
+      "deposits": 24.35006332397461,
+      "otherAssets": 0.417527824640274,
+      "listedStocks": 831.4620361328125,
+      "privateStocks": 465.4224853515625,
+      "indirectListedStocks": 337.2652587890625,
+      "indirectPrivateStocks": 227.6780853271484,
+      "averageNetWealth": 2420.38525390625
+    },
+    {
+      "year": 2008,
+      "class": 6,
+      "population": 2324,
+      "realEstateNet": 560.556640625,
+      "debt": 5.9198899269104,
+      "deposits": 32.10181427001953,
+      "otherAssets": 0.2328789681196213,
+      "listedStocks": 483.9064331054688,
+      "privateStocks": 346.3990783691406,
+      "indirectListedStocks": 198.1962890625,
+      "indirectPrivateStocks": 165.6031036376953,
+      "averageNetWealth": 1786.996215820313
+    },
+    {
+      "year": 2009,
+      "class": 6,
+      "population": 2331,
+      "realEstateNet": 582.858642578125,
+      "debt": 5.919765949249268,
+      "deposits": 46.95086669921875,
+      "otherAssets": 0.617781937122345,
+      "listedStocks": 484.7068176269531,
+      "privateStocks": 440.1453552246094,
+      "indirectListedStocks": 150.7893218994141,
+      "indirectPrivateStocks": 227.2718658447266,
+      "averageNetWealth": 1933.340698242188
+    },
+    {
+      "year": 2010,
+      "class": 6,
+      "population": 2331,
+      "realEstateNet": 719.0033569335938,
+      "debt": 6.315269947052002,
+      "deposits": 20.72648811340332,
+      "otherAssets": 0.684715747833252,
+      "listedStocks": 586.0379028320312,
+      "privateStocks": 489.3756103515625,
+      "indirectListedStocks": 178.4724426269531,
+      "indirectPrivateStocks": 234.2783966064453,
+      "averageNetWealth": 2228.578857421875
+    },
+    {
+      "year": 2011,
+      "class": 6,
+      "population": 2339,
+      "realEstateNet": 822.5106811523438,
+      "debt": 6.879478454589844,
+      "deposits": 30.15410423278809,
+      "otherAssets": 1.089800953865051,
+      "listedStocks": 601.5175170898438,
+      "privateStocks": 467.6775512695313,
+      "indirectListedStocks": 191.1695556640625,
+      "indirectPrivateStocks": 192.5990142822266,
+      "averageNetWealth": 2306.71826171875
+    },
+    {
+      "year": 2012,
+      "class": 6,
+      "population": 2348,
+      "realEstateNet": 1030.421752929688,
+      "debt": 8.396733283996582,
+      "deposits": 37.00721740722656,
+      "otherAssets": 0.7972558736801147,
+      "listedStocks": 451.2025451660156,
+      "privateStocks": 497.1482543945313,
+      "indirectListedStocks": 167.2261047363281,
+      "indirectPrivateStocks": 201.9345092773438,
+      "averageNetWealth": 2385.737548828125
+    },
+    {
+      "year": 2013,
+      "class": 6,
+      "population": 2350,
+      "realEstateNet": 1262.570678710938,
+      "debt": 10.02648735046387,
+      "deposits": 39.26305770874023,
+      "otherAssets": 0.2792127132415771,
+      "listedStocks": 586.8806762695312,
+      "privateStocks": 548.3128051757812,
+      "indirectListedStocks": 196.4900665283203,
+      "indirectPrivateStocks": 252.0701141357422,
+      "averageNetWealth": 2885.866455078125
+    },
+    {
+      "year": 2014,
+      "class": 6,
+      "population": 2355,
+      "realEstateNet": 1282.022338867188,
+      "debt": 11.86232280731201,
+      "deposits": 68.46524047851562,
+      "otherAssets": 0.2444889396429062,
+      "listedStocks": 658.4642944335938,
+      "privateStocks": 544.7059936523438,
+      "indirectListedStocks": 211.5401000976563,
+      "indirectPrivateStocks": 252.7973175048828,
+      "averageNetWealth": 3018.23974609375
+    },
+    {
+      "year": 2015,
+      "class": 6,
+      "population": 2364,
+      "realEstateNet": 1234.870971679688,
+      "debt": 11.49050331115723,
+      "deposits": 43.55818176269531,
+      "otherAssets": 0.3092634081840515,
+      "listedStocks": 611.2753295898438,
+      "privateStocks": 548.7418823242188,
+      "indirectListedStocks": 195.4542083740234,
+      "indirectPrivateStocks": 266.7680969238281,
+      "averageNetWealth": 2900.97802734375
+    },
+    {
+      "year": 2016,
+      "class": 6,
+      "population": 2367,
+      "realEstateNet": 1198.228759765625,
+      "debt": 10.27554512023926,
+      "deposits": 41.99590682983398,
+      "otherAssets": 0.3964281976222992,
+      "listedStocks": 635.9973754882812,
+      "privateStocks": 587.4923706054688,
+      "indirectListedStocks": 202.4373626708984,
+      "indirectPrivateStocks": 277.7442321777344,
+      "averageNetWealth": 2944.29248046875
+    },
+    {
+      "year": 2017,
+      "class": 6,
+      "population": 2370,
+      "realEstateNet": 1120.013427734375,
+      "debt": 11.00468158721924,
+      "deposits": 45.82860565185547,
+      "otherAssets": 0.9753515124320984,
+      "listedStocks": 695.2280883789062,
+      "privateStocks": 665.7835083007812,
+      "indirectListedStocks": 221.1786346435547,
+      "indirectPrivateStocks": 314.7105407714844,
+      "averageNetWealth": 3063.71826171875
+    },
+    {
+      "year": 2018,
+      "class": 6,
+      "population": 2372,
+      "realEstateNet": 1098.167114257813,
+      "debt": 8.831245422363281,
+      "deposits": 64.26461029052734,
+      "otherAssets": 1.684881091117859,
+      "listedStocks": 652.90283203125,
+      "privateStocks": 671.8717041015625,
+      "indirectListedStocks": 220.9845123291016,
+      "indirectPrivateStocks": 310.4065246582031,
+      "averageNetWealth": 3020.2822265625
+    },
+    {
+      "year": 2019,
+      "class": 6,
+      "population": 2372,
+      "realEstateNet": 1070.2314453125,
+      "debt": 8.284402847290039,
+      "deposits": 83.99514770507812,
+      "otherAssets": 2.842485427856445,
+      "listedStocks": 653.04541015625,
+      "privateStocks": 801.9539794921875,
+      "indirectListedStocks": 251.0563507080078,
+      "indirectPrivateStocks": 385.3076477050781,
+      "averageNetWealth": 3248.4326171875
+    },
+    {
+      "year": 2020,
+      "class": 6,
+      "population": 2372,
+      "realEstateNet": 1058.732177734375,
+      "debt": 8.295648574829102,
+      "deposits": 80.36195373535156,
+      "otherAssets": 4.020848751068115,
+      "listedStocks": 707.21923828125,
+      "privateStocks": 881.0386962890625,
+      "indirectListedStocks": 271.4281005859375,
+      "indirectPrivateStocks": 473.7624206542969,
+      "averageNetWealth": 3476.563232421875
+    },
+    {
+      "year": 2021,
+      "class": 6,
+      "population": 2371,
+      "realEstateNet": 1041.302734375,
+      "debt": 7.175663471221924,
+      "deposits": 71.89204406738281,
+      "otherAssets": 4.543436527252197,
+      "listedStocks": 974.194091796875,
+      "privateStocks": 1015.227172851563,
+      "indirectListedStocks": 353.7025756835938,
+      "indirectPrivateStocks": 575.080322265625,
+      "averageNetWealth": 4035.9423828125
+    },
+    {
+      "year": 2022,
+      "class": 6,
+      "population": 2364,
+      "realEstateNet": 1046.870727539063,
+      "debt": 7.412072658538818,
+      "deposits": 108.834846496582,
+      "otherAssets": 5.70759916305542,
+      "listedStocks": 785.9012451171875,
+      "privateStocks": 951.9231567382812,
+      "indirectListedStocks": 295.3245239257813,
+      "indirectPrivateStocks": 528.264892578125,
+      "averageNetWealth": 3722.826904296875
+    },
+    {
+      "year": 2023,
+      "class": 6,
+      "population": 2355,
+      "realEstateNet": 1047.517333984375,
+      "debt": 6.996535301208496,
+      "deposits": 172.3377532958984,
+      "otherAssets": 7.076757907867432,
+      "listedStocks": 899.645751953125,
+      "privateStocks": 1101.509155273438,
+      "indirectListedStocks": 402.2341918945313,
+      "indirectPrivateStocks": 590.5567626953125,
+      "averageNetWealth": 4220.87744140625
+    }
+  ],
+  "ageWealth": [
+    {
+      "year": 2004,
+      "ageGroup": 0,
+      "population": 6055907,
+      "wealthShare": 0.7501794695854187,
+      "averageWealth": 0.1167268007993698
+    },
+    {
+      "year": 2004,
+      "ageGroup": 1,
+      "population": 3921049,
+      "wealthShare": 4.114441394805908,
+      "averageWealth": 0.9887652397155762
+    },
+    {
+      "year": 2004,
+      "ageGroup": 2,
+      "population": 3624345,
+      "wealthShare": 12.96250438690186,
+      "averageWealth": 3.370109081268311
+    },
+    {
+      "year": 2004,
+      "ageGroup": 3,
+      "population": 3684909,
+      "wealthShare": 25.60363578796387,
+      "averageWealth": 6.547257900238037
+    },
+    {
+      "year": 2004,
+      "ageGroup": 4,
+      "population": 2484589,
+      "wealthShare": 25.55195045471191,
+      "averageWealth": 9.69067668914795
+    },
+    {
+      "year": 2004,
+      "ageGroup": 5,
+      "population": 1490839,
+      "wealthShare": 17.87963104248047,
+      "averageWealth": 11.30088424682617
+    },
+    {
+      "year": 2004,
+      "ageGroup": 6,
+      "population": 1009246,
+      "wealthShare": 10.31716632843018,
+      "averageWealth": 9.632699012756348
+    },
+    {
+      "year": 2004,
+      "ageGroup": 7,
+      "population": 362697,
+      "wealthShare": 2.820484399795532,
+      "averageWealth": 7.327643394470215
+    },
+    {
+      "year": 2005,
+      "ageGroup": 0,
+      "population": 5922389,
+      "wealthShare": 0.7790115475654602,
+      "averageWealth": 0.1244770810008049
+    },
+    {
+      "year": 2005,
+      "ageGroup": 1,
+      "population": 3936578,
+      "wealthShare": 4.073986530303955,
+      "averageWealth": 0.9793618321418762
+    },
+    {
+      "year": 2005,
+      "ageGroup": 2,
+      "population": 3633597,
+      "wealthShare": 12.54554843902588,
+      "averageWealth": 3.267347574234009
+    },
+    {
+      "year": 2005,
+      "ageGroup": 3,
+      "population": 3722154,
+      "wealthShare": 24.99869537353516,
+      "averageWealth": 6.355730056762695
+    },
+    {
+      "year": 2005,
+      "ageGroup": 4,
+      "population": 2687439,
+      "wealthShare": 26.84306526184082,
+      "averageWealth": 9.452265739440918
+    },
+    {
+      "year": 2005,
+      "ageGroup": 5,
+      "population": 1490292,
+      "wealthShare": 17.30744934082031,
+      "averageWealth": 10.99016284942627
+    },
+    {
+      "year": 2005,
+      "ageGroup": 6,
+      "population": 1038253,
+      "wealthShare": 10.43136978149414,
+      "averageWealth": 9.507811546325684
+    },
+    {
+      "year": 2005,
+      "ageGroup": 7,
+      "population": 402226,
+      "wealthShare": 3.020864486694336,
+      "averageWealth": 7.107281684875488
+    },
+    {
+      "year": 2006,
+      "ageGroup": 0,
+      "population": 5825479,
+      "wealthShare": 0.8397536277770996,
+      "averageWealth": 0.141180232167244
+    },
+    {
+      "year": 2006,
+      "ageGroup": 1,
+      "population": 3840420,
+      "wealthShare": 3.839644908905029,
+      "averageWealth": 0.9791877865791321
+    },
+    {
+      "year": 2006,
+      "ageGroup": 2,
+      "population": 3683775,
+      "wealthShare": 12.1098108291626,
+      "averageWealth": 3.219570159912109
+    },
+    {
+      "year": 2006,
+      "ageGroup": 3,
+      "population": 3750800,
+      "wealthShare": 24.40020370483398,
+      "averageWealth": 6.371228694915771
+    },
+    {
+      "year": 2006,
+      "ageGroup": 4,
+      "population": 2880302,
+      "wealthShare": 28.09220886230469,
+      "averageWealth": 9.55215835571289
+    },
+    {
+      "year": 2006,
+      "ageGroup": 5,
+      "population": 1503842,
+      "wealthShare": 16.94502639770508,
+      "averageWealth": 11.03554248809814
+    },
+    {
+      "year": 2006,
+      "ageGroup": 6,
+      "population": 1060166,
+      "wealthShare": 10.52578449249268,
+      "averageWealth": 9.723760604858398
+    },
+    {
+      "year": 2006,
+      "ageGroup": 7,
+      "population": 446304,
+      "wealthShare": 3.247565984725952,
+      "averageWealth": 7.126574516296387
+    },
+    {
+      "year": 2007,
+      "ageGroup": 0,
+      "population": 5720532,
+      "wealthShare": 0.8316819667816162,
+      "averageWealth": 0.1518575996160507
+    },
+    {
+      "year": 2007,
+      "ageGroup": 1,
+      "population": 3773362,
+      "wealthShare": 3.672311305999756,
+      "averageWealth": 1.016545176506042
+    },
+    {
+      "year": 2007,
+      "ageGroup": 2,
+      "population": 3721628,
+      "wealthShare": 11.86533069610596,
+      "averageWealth": 3.330140590667725
+    },
+    {
+      "year": 2007,
+      "ageGroup": 3,
+      "population": 3762584,
+      "wealthShare": 23.71587371826172,
+      "averageWealth": 6.583678245544434
+    },
+    {
+      "year": 2007,
+      "ageGroup": 4,
+      "population": 3024632,
+      "wealthShare": 28.7205753326416,
+      "averageWealth": 9.918277740478516
+    },
+    {
+      "year": 2007,
+      "ageGroup": 5,
+      "population": 1544110,
+      "wealthShare": 16.98201370239258,
+      "averageWealth": 11.48752880096436
+    },
+    {
+      "year": 2007,
+      "ageGroup": 6,
+      "population": 1085015,
+      "wealthShare": 10.63558578491211,
+      "averageWealth": 10.23861789703369
+    },
+    {
+      "year": 2007,
+      "ageGroup": 7,
+      "population": 489194,
+      "wealthShare": 3.576621532440186,
+      "averageWealth": 7.636731624603271
+    },
+    {
+      "year": 2008,
+      "ageGroup": 0,
+      "population": 5578667,
+      "wealthShare": 0.7894647121429443,
+      "averageWealth": 0.1418757885694504
+    },
+    {
+      "year": 2008,
+      "ageGroup": 1,
+      "population": 3718172,
+      "wealthShare": 3.466045141220093,
+      "averageWealth": 0.9345675706863403
+    },
+    {
+      "year": 2008,
+      "ageGroup": 2,
+      "population": 3763702,
+      "wealthShare": 11.20282077789307,
+      "averageWealth": 2.984132766723633
+    },
+    {
+      "year": 2008,
+      "ageGroup": 3,
+      "population": 3774615,
+      "wealthShare": 22.87123680114746,
+      "averageWealth": 6.074673652648926
+    },
+    {
+      "year": 2008,
+      "ageGroup": 4,
+      "population": 3160353,
+      "wealthShare": 29.10159111022949,
+      "averageWealth": 9.231815338134766
+    },
+    {
+      "year": 2008,
+      "ageGroup": 5,
+      "population": 1607490,
+      "wealthShare": 17.64316940307617,
+      "averageWealth": 11.003586769104
+    },
+    {
+      "year": 2008,
+      "ageGroup": 6,
+      "population": 1105266,
+      "wealthShare": 11.06555652618408,
+      "averageWealth": 10.03719615936279
+    },
+    {
+      "year": 2008,
+      "ageGroup": 7,
+      "population": 533589,
+      "wealthShare": 3.860115528106689,
+      "averageWealth": 7.252695083618164
+    },
+    {
+      "year": 2009,
+      "ageGroup": 0,
+      "population": 5462945,
+      "wealthShare": 0.793872058391571,
+      "averageWealth": 0.1515613049268723
+    },
+    {
+      "year": 2009,
+      "ageGroup": 1,
+      "population": 3613840,
+      "wealthShare": 3.275290966033936,
+      "averageWealth": 0.9452477097511292
+    },
+    {
+      "year": 2009,
+      "ageGroup": 2,
+      "population": 3806341,
+      "wealthShare": 10.58882331848145,
+      "averageWealth": 2.901380300521851
+    },
+    {
+      "year": 2009,
+      "ageGroup": 3,
+      "population": 3765722,
+      "wealthShare": 21.75406074523926,
+      "averageWealth": 6.02499532699585
+    },
+    {
+      "year": 2009,
+      "ageGroup": 4,
+      "population": 3269894,
+      "wealthShare": 29.32440376281738,
+      "averageWealth": 9.353199005126953
+    },
+    {
+      "year": 2009,
+      "ageGroup": 5,
+      "population": 1685609,
+      "wealthShare": 18.48385429382324,
+      "averageWealth": 11.43669033050537
+    },
+    {
+      "year": 2009,
+      "ageGroup": 6,
+      "population": 1125364,
+      "wealthShare": 11.49347686767578,
+      "averageWealth": 10.65180110931396
+    },
+    {
+      "year": 2009,
+      "ageGroup": 7,
+      "population": 570678,
+      "wealthShare": 4.286210536956787,
+      "averageWealth": 7.833341598510742
+    },
+    {
+      "year": 2010,
+      "ageGroup": 0,
+      "population": 5296678,
+      "wealthShare": 0.7452825903892517,
+      "averageWealth": 0.1605287790298462
+    },
+    {
+      "year": 2010,
+      "ageGroup": 1,
+      "population": 3535995,
+      "wealthShare": 3.084048986434937,
+      "averageWealth": 0.9950504899024963
+    },
+    {
+      "year": 2010,
+      "ageGroup": 2,
+      "population": 3836136,
+      "wealthShare": 10.08893299102783,
+      "averageWealth": 3.000452280044556
+    },
+    {
+      "year": 2010,
+      "ageGroup": 3,
+      "population": 3755758,
+      "wealthShare": 20.78459167480469,
+      "averageWealth": 6.313633441925049
+    },
+    {
+      "year": 2010,
+      "ageGroup": 4,
+      "population": 3366433,
+      "wealthShare": 29.30838966369629,
+      "averageWealth": 9.932475090026855
+    },
+    {
+      "year": 2010,
+      "ageGroup": 5,
+      "population": 1775491,
+      "wealthShare": 19.40448570251465,
+      "averageWealth": 12.46864223480225
+    },
+    {
+      "year": 2010,
+      "ageGroup": 6,
+      "population": 1148896,
+      "wealthShare": 11.88879871368408,
+      "averageWealth": 11.80572700500488
+    },
+    {
+      "year": 2010,
+      "ageGroup": 7,
+      "population": 607097,
+      "wealthShare": 4.695471286773682,
+      "averageWealth": 8.823819160461426
+    },
+    {
+      "year": 2011,
+      "ageGroup": 0,
+      "population": 5178524,
+      "wealthShare": 0.7120209336280823,
+      "averageWealth": 0.1654180139303207
+    },
+    {
+      "year": 2011,
+      "ageGroup": 1,
+      "population": 3437119,
+      "wealthShare": 2.901664733886719,
+      "averageWealth": 1.015660762786865
+    },
+    {
+      "year": 2011,
+      "ageGroup": 2,
+      "population": 3884473,
+      "wealthShare": 9.73590087890625,
+      "averageWealth": 3.015366077423096
+    },
+    {
+      "year": 2011,
+      "ageGroup": 3,
+      "population": 3736745,
+      "wealthShare": 20.04509162902832,
+      "averageWealth": 6.453726768493652
+    },
+    {
+      "year": 2011,
+      "ageGroup": 4,
+      "population": 3420262,
+      "wealthShare": 29.0088062286377,
+      "averageWealth": 10.20390701293945
+    },
+    {
+      "year": 2011,
+      "ageGroup": 5,
+      "population": 1911868,
+      "wealthShare": 20.43838119506836,
+      "averageWealth": 12.86129188537598
+    },
+    {
+      "year": 2011,
+      "ageGroup": 6,
+      "population": 1172189,
+      "wealthShare": 12.15201950073242,
+      "averageWealth": 12.47230815887451
+    },
+    {
+      "year": 2011,
+      "ageGroup": 7,
+      "population": 638365,
+      "wealthShare": 5.006113052368164,
+      "averageWealth": 9.43468952178955
+    },
+    {
+      "year": 2012,
+      "ageGroup": 0,
+      "population": 5095517,
+      "wealthShare": 0.6834691762924194,
+      "averageWealth": 0.1768225133419037
+    },
+    {
+      "year": 2012,
+      "ageGroup": 1,
+      "population": 3349058,
+      "wealthShare": 2.777836799621582,
+      "averageWealth": 1.093429923057556
+    },
+    {
+      "year": 2012,
+      "ageGroup": 2,
+      "population": 3930161,
+      "wealthShare": 9.66280746459961,
+      "averageWealth": 3.241155862808228
+    },
+    {
+      "year": 2012,
+      "ageGroup": 3,
+      "population": 3700686,
+      "wealthShare": 19.51019668579102,
+      "averageWealth": 6.950023651123047
+    },
+    {
+      "year": 2012,
+      "ageGroup": 4,
+      "population": 3482457,
+      "wealthShare": 28.7457160949707,
+      "averageWealth": 10.88163757324219
+    },
+    {
+      "year": 2012,
+      "ageGroup": 5,
+      "population": 2043571,
+      "wealthShare": 21.19294548034668,
+      "averageWealth": 13.67125797271729
+    },
+    {
+      "year": 2012,
+      "ageGroup": 6,
+      "population": 1196531,
+      "wealthShare": 12.23867416381836,
+      "averageWealth": 13.48395538330078
+    },
+    {
+      "year": 2012,
+      "ageGroup": 7,
+      "population": 665193,
+      "wealthShare": 5.188361167907715,
+      "averageWealth": 10.28227996826172
+    },
+    {
+      "year": 2013,
+      "ageGroup": 0,
+      "population": 4965784,
+      "wealthShare": 0.6569626331329346,
+      "averageWealth": 0.1916825175285339
+    },
+    {
+      "year": 2013,
+      "ageGroup": 1,
+      "population": 3288969,
+      "wealthShare": 2.652871608734131,
+      "averageWealth": 1.168654441833496
+    },
+    {
+      "year": 2013,
+      "ageGroup": 2,
+      "population": 3948279,
+      "wealthShare": 9.465394020080566,
+      "averageWealth": 3.473446130752563
+    },
+    {
+      "year": 2013,
+      "ageGroup": 3,
+      "population": 3658193,
+      "wealthShare": 18.7799072265625,
+      "averageWealth": 7.438005924224854
+    },
+    {
+      "year": 2013,
+      "ageGroup": 4,
+      "population": 3544763,
+      "wealthShare": 28.49943351745605,
+      "averageWealth": 11.6487340927124
+    },
+    {
+      "year": 2013,
+      "ageGroup": 5,
+      "population": 2178124,
+      "wealthShare": 22.12919425964355,
+      "averageWealth": 14.72016525268555
+    },
+    {
+      "year": 2013,
+      "ageGroup": 6,
+      "population": 1224300,
+      "wealthShare": 12.43593788146973,
+      "averageWealth": 14.71703624725342
+    },
+    {
+      "year": 2013,
+      "ageGroup": 7,
+      "population": 689148,
+      "wealthShare": 5.380293369293213,
+      "averageWealth": 11.31157684326172
+    },
+    {
+      "year": 2014,
+      "ageGroup": 0,
+      "population": 4856729,
+      "wealthShare": 0.6520144939422607,
+      "averageWealth": 0.2072097659111023
+    },
+    {
+      "year": 2014,
+      "ageGroup": 1,
+      "population": 3240776,
+      "wealthShare": 2.562675714492798,
+      "averageWealth": 1.220510482788086
+    },
+    {
+      "year": 2014,
+      "ageGroup": 2,
+      "population": 3959723,
+      "wealthShare": 9.161964416503906,
+      "averageWealth": 3.571253299713135
+    },
+    {
+      "year": 2014,
+      "ageGroup": 3,
+      "population": 3627925,
+      "wealthShare": 18.08511924743652,
+      "averageWealth": 7.694137573242188
+    },
+    {
+      "year": 2014,
+      "ageGroup": 4,
+      "population": 3591501,
+      "wealthShare": 28.26286315917969,
+      "averageWealth": 12.14610481262207
+    },
+    {
+      "year": 2014,
+      "ageGroup": 5,
+      "population": 2325880,
+      "wealthShare": 23.22638130187988,
+      "averageWealth": 15.41313934326172
+    },
+    {
+      "year": 2014,
+      "ageGroup": 6,
+      "population": 1244778,
+      "wealthShare": 12.52013683319092,
+      "averageWealth": 15.52437210083008
+    },
+    {
+      "year": 2014,
+      "ageGroup": 7,
+      "population": 711136,
+      "wealthShare": 5.528848171234131,
+      "averageWealth": 11.99993324279785
+    },
+    {
+      "year": 2015,
+      "ageGroup": 0,
+      "population": 4747191,
+      "wealthShare": 0.6324546337127686,
+      "averageWealth": 0.21207095682621
+    },
+    {
+      "year": 2015,
+      "ageGroup": 1,
+      "population": 3224197,
+      "wealthShare": 2.440717697143555,
+      "averageWealth": 1.204992890357971
+    },
+    {
+      "year": 2015,
+      "ageGroup": 2,
+      "population": 3941662,
+      "wealthShare": 8.758468627929688,
+      "averageWealth": 3.537018299102783
+    },
+    {
+      "year": 2015,
+      "ageGroup": 3,
+      "population": 3613979,
+      "wealthShare": 17.26057815551758,
+      "averageWealth": 7.602530956268311
+    },
+    {
+      "year": 2015,
+      "ageGroup": 4,
+      "population": 3616952,
+      "wealthShare": 27.77017784118652,
+      "averageWealth": 12.22149753570557
+    },
+    {
+      "year": 2015,
+      "ageGroup": 5,
+      "population": 2511500,
+      "wealthShare": 24.65337944030762,
+      "averageWealth": 15.62542247772217
+    },
+    {
+      "year": 2015,
+      "ageGroup": 6,
+      "population": 1242014,
+      "wealthShare": 12.56764698028564,
+      "averageWealth": 16.10704803466797
+    },
+    {
+      "year": 2015,
+      "ageGroup": 7,
+      "population": 735318,
+      "wealthShare": 5.916579246520996,
+      "averageWealth": 12.80807876586914
+    },
+    {
+      "year": 2016,
+      "ageGroup": 0,
+      "population": 4633898,
+      "wealthShare": 0.6157837510108948,
+      "averageWealth": 0.2124909907579422
+    },
+    {
+      "year": 2016,
+      "ageGroup": 1,
+      "population": 3243561,
+      "wealthShare": 2.362540245056152,
+      "averageWealth": 1.164704918861389
+    },
+    {
+      "year": 2016,
+      "ageGroup": 2,
+      "population": 3825087,
+      "wealthShare": 8.153647422790527,
+      "averageWealth": 3.408547639846802
+    },
+    {
+      "year": 2016,
+      "ageGroup": 3,
+      "population": 3649463,
+      "wealthShare": 16.68146896362305,
+      "averageWealth": 7.309103012084961
+    },
+    {
+      "year": 2016,
+      "ageGroup": 4,
+      "population": 3636465,
+      "wealthShare": 27.15147590637207,
+      "averageWealth": 11.93913269042969
+    },
+    {
+      "year": 2016,
+      "ageGroup": 5,
+      "population": 2687801,
+      "wealthShare": 26.09176635742188,
+      "averageWealth": 15.52262401580811
+    },
+    {
+      "year": 2016,
+      "ageGroup": 6,
+      "population": 1251630,
+      "wealthShare": 12.7073221206665,
+      "averageWealth": 16.23442268371582
+    },
+    {
+      "year": 2016,
+      "ageGroup": 7,
+      "population": 753983,
+      "wealthShare": 6.235989093780518,
+      "averageWealth": 13.22520923614502
+    },
+    {
+      "year": 2017,
+      "ageGroup": 0,
+      "population": 4506954,
+      "wealthShare": 0.5986546874046326,
+      "averageWealth": 0.2181072384119034
+    },
+    {
+      "year": 2017,
+      "ageGroup": 1,
+      "population": 3256100,
+      "wealthShare": 2.33666205406189,
+      "averageWealth": 1.178351879119873
+    },
+    {
+      "year": 2017,
+      "ageGroup": 2,
+      "population": 3744900,
+      "wealthShare": 7.809799671173096,
+      "averageWealth": 3.424337148666382
+    },
+    {
+      "year": 2017,
+      "ageGroup": 3,
+      "population": 3675809,
+      "wealthShare": 16.17785263061523,
+      "averageWealth": 7.226779460906982
+    },
+    {
+      "year": 2017,
+      "ageGroup": 4,
+      "population": 3642185,
+      "wealthShare": 26.58848571777344,
+      "averageWealth": 11.98694324493408
+    },
+    {
+      "year": 2017,
+      "ageGroup": 5,
+      "population": 2819215,
+      "wealthShare": 26.87353515625,
+      "averageWealth": 15.65213012695313
+    },
+    {
+      "year": 2017,
+      "ageGroup": 6,
+      "population": 1287763,
+      "wealthShare": 13.10878753662109,
+      "averageWealth": 16.71488571166992
+    },
+    {
+      "year": 2017,
+      "ageGroup": 7,
+      "population": 777513,
+      "wealthShare": 6.506225109100342,
+      "averageWealth": 13.74036407470703
+    },
+    {
+      "year": 2018,
+      "ageGroup": 0,
+      "population": 4421911,
+      "wealthShare": 0.5959851741790771,
+      "averageWealth": 0.2214534729719162
+    },
+    {
+      "year": 2018,
+      "ageGroup": 1,
+      "population": 3181079,
+      "wealthShare": 2.270796060562134,
+      "averageWealth": 1.17289924621582
+    },
+    {
+      "year": 2018,
+      "ageGroup": 2,
+      "population": 3676065,
+      "wealthShare": 7.550335884094238,
+      "averageWealth": 3.374738693237305
+    },
+    {
+      "year": 2018,
+      "ageGroup": 3,
+      "population": 3703868,
+      "wealthShare": 15.72557735443115,
+      "averageWealth": 6.976027488708496
+    },
+    {
+      "year": 2018,
+      "ageGroup": 4,
+      "population": 3649043,
+      "wealthShare": 26.11785125732422,
+      "averageWealth": 11.76022243499756
+    },
+    {
+      "year": 2018,
+      "ageGroup": 5,
+      "population": 2943113,
+      "wealthShare": 27.45032119750977,
+      "averageWealth": 15.32489681243896
+    },
+    {
+      "year": 2018,
+      "ageGroup": 6,
+      "population": 1345266,
+      "wealthShare": 13.56335926055908,
+      "averageWealth": 16.56594276428223
+    },
+    {
+      "year": 2018,
+      "ageGroup": 7,
+      "population": 801625,
+      "wealthShare": 6.725768566131592,
+      "averageWealth": 13.78566551208496
+    },
+    {
+      "year": 2019,
+      "ageGroup": 0,
+      "population": 4316130,
+      "wealthShare": 0.5954607129096985,
+      "averageWealth": 0.2328290045261383
+    },
+    {
+      "year": 2019,
+      "ageGroup": 1,
+      "population": 3151926,
+      "wealthShare": 2.278212547302246,
+      "averageWealth": 1.219822764396667
+    },
+    {
+      "year": 2019,
+      "ageGroup": 2,
+      "population": 3564700,
+      "wealthShare": 7.254062652587891,
+      "averageWealth": 3.434288740158081
+    },
+    {
+      "year": 2019,
+      "ageGroup": 3,
+      "population": 3741391,
+      "wealthShare": 15.37735843658447,
+      "averageWealth": 6.936288356781006
+    },
+    {
+      "year": 2019,
+      "ageGroup": 4,
+      "population": 3645382,
+      "wealthShare": 25.56335830688477,
+      "averageWealth": 11.83459377288818
+    },
+    {
+      "year": 2019,
+      "ageGroup": 5,
+      "population": 3050162,
+      "wealthShare": 27.83390235900879,
+      "averageWealth": 15.40031814575195
+    },
+    {
+      "year": 2019,
+      "ageGroup": 6,
+      "population": 1420830,
+      "wealthShare": 14.11972045898438,
+      "averageWealth": 16.7711353302002
+    },
+    {
+      "year": 2019,
+      "ageGroup": 7,
+      "population": 830997,
+      "wealthShare": 6.977931976318359,
+      "averageWealth": 14.17117118835449
+    },
+    {
+      "year": 2020,
+      "ageGroup": 0,
+      "population": 4172978,
+      "wealthShare": 0.5709857940673828,
+      "averageWealth": 0.2437473833560944
+    },
+    {
+      "year": 2020,
+      "ageGroup": 1,
+      "population": 3122021,
+      "wealthShare": 2.234149932861328,
+      "averageWealth": 1.274785876274109
+    },
+    {
+      "year": 2020,
+      "ageGroup": 2,
+      "population": 3487179,
+      "wealthShare": 6.991508007049561,
+      "averageWealth": 3.571555137634277
+    },
+    {
+      "year": 2020,
+      "ageGroup": 3,
+      "population": 3772749,
+      "wealthShare": 14.89090442657471,
+      "averageWealth": 7.031110286712646
+    },
+    {
+      "year": 2020,
+      "ageGroup": 4,
+      "population": 3640036,
+      "wealthShare": 24.80304527282715,
+      "averageWealth": 12.13836097717285
+    },
+    {
+      "year": 2020,
+      "ageGroup": 5,
+      "population": 3143695,
+      "wealthShare": 28.00865364074707,
+      "averageWealth": 15.87130355834961
+    },
+    {
+      "year": 2020,
+      "ageGroup": 6,
+      "population": 1507573,
+      "wealthShare": 15.04195976257324,
+      "averageWealth": 17.77406692504883
+    },
+    {
+      "year": 2020,
+      "ageGroup": 7,
+      "population": 865930,
+      "wealthShare": 7.45879077911377,
+      "averageWealth": 15.34427452087402
+    },
+    {
+      "year": 2021,
+      "ageGroup": 0,
+      "population": 4074570,
+      "wealthShare": 0.5651935338973999,
+      "averageWealth": 0.2663518488407135
+    },
+    {
+      "year": 2021,
+      "ageGroup": 1,
+      "population": 3059778,
+      "wealthShare": 2.207465171813965,
+      "averageWealth": 1.385301351547241
+    },
+    {
+      "year": 2021,
+      "ageGroup": 2,
+      "population": 3390786,
+      "wealthShare": 6.672242164611816,
+      "averageWealth": 3.778433084487915
+    },
+    {
+      "year": 2021,
+      "ageGroup": 3,
+      "population": 3820179,
+      "wealthShare": 14.58244514465332,
+      "averageWealth": 7.329712390899658
+    },
+    {
+      "year": 2021,
+      "ageGroup": 4,
+      "population": 3623004,
+      "wealthShare": 24.15678405761719,
+      "averageWealth": 12.8029670715332
+    },
+    {
+      "year": 2021,
+      "ageGroup": 5,
+      "population": 3196646,
+      "wealthShare": 28.01948165893555,
+      "averageWealth": 16.83084297180176
+    },
+    {
+      "year": 2021,
+      "ageGroup": 6,
+      "population": 1633476,
+      "wealthShare": 15.94038581848145,
+      "averageWealth": 18.73813629150391
+    },
+    {
+      "year": 2021,
+      "ageGroup": 7,
+      "population": 895042,
+      "wealthShare": 7.855998992919922,
+      "averageWealth": 16.85381889343262
+    },
+    {
+      "year": 2022,
+      "ageGroup": 0,
+      "population": 3967153,
+      "wealthShare": 0.5538658499717712,
+      "averageWealth": 0.267538994550705
+    },
+    {
+      "year": 2022,
+      "ageGroup": 1,
+      "population": 2985067,
+      "wealthShare": 2.173489093780518,
+      "averageWealth": 1.395291209220886
+    },
+    {
+      "year": 2022,
+      "ageGroup": 2,
+      "population": 3306289,
+      "wealthShare": 6.474908828735352,
+      "averageWealth": 3.752790451049805
+    },
+    {
+      "year": 2022,
+      "ageGroup": 3,
+      "population": 3865974,
+      "wealthShare": 14.56716156005859,
+      "averageWealth": 7.220669746398926
+    },
+    {
+      "year": 2022,
+      "ageGroup": 4,
+      "population": 3589198,
+      "wealthShare": 23.60327529907227,
+      "averageWealth": 12.60190868377686
+    },
+    {
+      "year": 2022,
+      "ageGroup": 5,
+      "population": 3255610,
+      "wealthShare": 28.1195068359375,
+      "averageWealth": 16.55147933959961
+    },
+    {
+      "year": 2022,
+      "ageGroup": 6,
+      "population": 1749862,
+      "wealthShare": 16.66850280761719,
+      "averageWealth": 18.25384140014648
+    },
+    {
+      "year": 2022,
+      "ageGroup": 7,
+      "population": 908685,
+      "wealthShare": 7.839289665222168,
+      "averageWealth": 16.53197860717773
+    },
+    {
+      "year": 2023,
+      "ageGroup": 0,
+      "population": 3868144,
+      "wealthShare": 0.5756894946098328,
+      "averageWealth": 0.2942143380641937
+    },
+    {
+      "year": 2023,
+      "ageGroup": 1,
+      "population": 2884789,
+      "wealthShare": 2.147607564926147,
+      "averageWealth": 1.471699118614197
+    },
+    {
+      "year": 2023,
+      "ageGroup": 2,
+      "population": 3250321,
+      "wealthShare": 6.414754390716553,
+      "averageWealth": 3.901503086090088
+    },
+    {
+      "year": 2023,
+      "ageGroup": 3,
+      "population": 3889476,
+      "wealthShare": 14.57739353179932,
+      "averageWealth": 7.409125328063965
+    },
+    {
+      "year": 2023,
+      "ageGroup": 4,
+      "population": 3550867,
+      "wealthShare": 23.03211402893066,
+      "averageWealth": 12.8226432800293
+    },
+    {
+      "year": 2023,
+      "ageGroup": 5,
+      "population": 3314222,
+      "wealthShare": 28.24091720581055,
+      "averageWealth": 16.84516906738281
+    },
+    {
+      "year": 2023,
+      "ageGroup": 6,
+      "population": 1869169,
+      "wealthShare": 17.33686447143555,
+      "averageWealth": 18.33581161499023
+    },
+    {
+      "year": 2023,
+      "ageGroup": 7,
+      "population": 927792,
+      "wealthShare": 7.674656867980957,
+      "averageWealth": 16.35258865356445
+    }
+  ],
+  "gini": [
+    {
+      "year": 2004,
+      "population": 22633581,
+      "realEstate": 0.6363130211830139,
+      "listedStocks": 0.1253174245357513,
+      "deposits": 0.06654293835163116,
+      "debt": 0.0,
+      "indirectStocks": 0.00989481620490551,
+      "gini": 0.8380681872367859
+    },
+    {
+      "year": 2005,
+      "population": 22832928,
+      "realEstate": 0.6335927248001099,
+      "listedStocks": 0.1227629333734512,
+      "deposits": 0.07038003206253052,
+      "debt": 0.0,
+      "indirectStocks": 0.0121549079194665,
+      "gini": 0.8388906121253967
+    },
+    {
+      "year": 2006,
+      "population": 22991088,
+      "realEstate": 0.6246411800384521,
+      "listedStocks": 0.1240324899554253,
+      "deposits": 0.07551879435777664,
+      "debt": 0.0,
+      "indirectStocks": 0.01566431485116482,
+      "gini": 0.8398568034172058
+    },
+    {
+      "year": 2007,
+      "population": 23121057,
+      "realEstate": 0.589327871799469,
+      "listedStocks": 0.1452200263738632,
+      "deposits": 0.08512108027935028,
+      "debt": 0.0005644678603857756,
+      "indirectStocks": 0.01821147277951241,
+      "gini": 0.8384449481964111
+    },
+    {
+      "year": 2008,
+      "population": 23241854,
+      "realEstate": 0.6014151573181152,
+      "listedStocks": 0.1192239075899124,
+      "deposits": 0.09572244435548782,
+      "debt": 0.0003610784478951246,
+      "indirectStocks": 0.01372529100626707,
+      "gini": 0.8304479122161865
+    },
+    {
+      "year": 2009,
+      "population": 23300393,
+      "realEstate": 0.5845838189125061,
+      "listedStocks": 0.1167100667953491,
+      "deposits": 0.1160493493080139,
+      "debt": 0.000357938784873113,
+      "indirectStocks": 0.01380476728081703,
+      "gini": 0.8315059542655945
+    },
+    {
+      "year": 2010,
+      "population": 23322484,
+      "realEstate": 0.5760979652404785,
+      "listedStocks": 0.1206199824810028,
+      "deposits": 0.1215021461248398,
+      "debt": 0.0002128606720361859,
+      "indirectStocks": 0.01416063029319048,
+      "gini": 0.8325936198234558
+    },
+    {
+      "year": 2011,
+      "population": 23379545,
+      "realEstate": 0.5839011073112488,
+      "listedStocks": 0.1135416701436043,
+      "deposits": 0.1175559535622597,
+      "debt": 0.000179857641342096,
+      "indirectStocks": 0.01329628005623817,
+      "gini": 0.8284748792648315
+    },
+    {
+      "year": 2012,
+      "population": 23463174,
+      "realEstate": 0.6107596158981323,
+      "listedStocks": 0.09614978730678558,
+      "deposits": 0.1061828806996346,
+      "debt": 0.0001352789258817211,
+      "indirectStocks": 0.01221475750207901,
+      "gini": 0.8254423141479492
+    },
+    {
+      "year": 2013,
+      "population": 23497560,
+      "realEstate": 0.6132526993751526,
+      "listedStocks": 0.0946209505200386,
+      "deposits": 0.1040723621845245,
+      "debt": 0.0001148668889072724,
+      "indirectStocks": 0.01327675208449364,
+      "gini": 0.8253376483917236
+    },
+    {
+      "year": 2014,
+      "population": 23558448,
+      "realEstate": 0.6170445680618286,
+      "listedStocks": 0.09478328377008438,
+      "deposits": 0.09968673437833786,
+      "debt": 9.147885430138558e-05,
+      "indirectStocks": 0.01351574528962374,
+      "gini": 0.8251218199729919
+    },
+    {
+      "year": 2015,
+      "population": 23632813,
+      "realEstate": 0.618105411529541,
+      "listedStocks": 0.08849525451660156,
+      "deposits": 0.1043863967061043,
+      "debt": 9.48767046793364e-05,
+      "indirectStocks": 0.01345052197575569,
+      "gini": 0.8245324492454529
+    },
+    {
+      "year": 2016,
+      "population": 23681888,
+      "realEstate": 0.6095438003540039,
+      "listedStocks": 0.09084449708461761,
+      "deposits": 0.1090921014547348,
+      "debt": 8.04076116764918e-05,
+      "indirectStocks": 0.01428861357271671,
+      "gini": 0.8238494396209717
+    },
+    {
+      "year": 2017,
+      "population": 23710439,
+      "realEstate": 0.6062531471252441,
+      "listedStocks": 0.09315484762191772,
+      "deposits": 0.1093320250511169,
+      "debt": 5.773216980742291e-05,
+      "indirectStocks": 0.01533324830234051,
+      "gini": 0.8241310119628906
+    },
+    {
+      "year": 2018,
+      "population": 23721970,
+      "realEstate": 0.6087498664855957,
+      "listedStocks": 0.09478890895843506,
+      "deposits": 0.1040392592549324,
+      "debt": 6.553938146680593e-05,
+      "indirectStocks": 0.01576292514801025,
+      "gini": 0.8234065175056458
+    },
+    {
+      "year": 2019,
+      "population": 23721518,
+      "realEstate": 0.6083328723907471,
+      "listedStocks": 0.09590917080640793,
+      "deposits": 0.1012089997529984,
+      "debt": 9.022236918099225e-05,
+      "indirectStocks": 0.0173406433314085,
+      "gini": 0.8228818774223328
+    },
+    {
+      "year": 2020,
+      "population": 23712161,
+      "realEstate": 0.5923605561256409,
+      "listedStocks": 0.09946735948324203,
+      "deposits": 0.1109369248151779,
+      "debt": 0.0001016594542306848,
+      "indirectStocks": 0.01918274164199829,
+      "gini": 0.8220492005348206
+    },
+    {
+      "year": 2021,
+      "population": 23693481,
+      "realEstate": 0.5716572403907776,
+      "listedStocks": 0.1125817745923996,
+      "deposits": 0.113526739180088,
+      "debt": 0.0001151805408881046,
+      "indirectStocks": 0.0217700581997633,
+      "gini": 0.8196509480476379
+    },
+    {
+      "year": 2022,
+      "population": 23627838,
+      "realEstate": 0.5871502161026001,
+      "listedStocks": 0.1046983748674393,
+      "deposits": 0.1036031395196915,
+      "debt": 0.0001553841721033677,
+      "indirectStocks": 0.02090722508728504,
+      "gini": 0.8165143728256226
+    },
+    {
+      "year": 2023,
+      "population": 23554780,
+      "realEstate": 0.592474639415741,
+      "listedStocks": 0.1107723489403725,
+      "deposits": 0.08852607756853104,
+      "debt": 0.0001946612464962527,
+      "indirectStocks": 0.02329721301794052,
+      "gini": 0.8152649402618408
+    }
+  ],
+  "growth": [
+    {
+      "age": 0,
+      "population": 220774,
+      "wealthGrowth2023v2004": 112.472526550293,
+      "wealthGrowth2023v2014": -0.5154876708984375,
+      "wealthGrowth2014v2004": 113.5734710693359
+    },
+    {
+      "age": 1,
+      "population": 229418,
+      "wealthGrowth2023v2004": 297.4085693359375,
+      "wealthGrowth2023v2014": 92.57469940185547,
+      "wealthGrowth2014v2004": 106.3659286499023
+    },
+    {
+      "age": 2,
+      "population": 248385,
+      "wealthGrowth2023v2004": 129.6134033203125,
+      "wealthGrowth2023v2014": 44.34066390991211,
+      "wealthGrowth2014v2004": 59.07741928100586
+    },
+    {
+      "age": 3,
+      "population": 259109,
+      "wealthGrowth2023v2004": 128.9808044433594,
+      "wealthGrowth2023v2014": 37.20565032958984,
+      "wealthGrowth2014v2004": 66.88875579833984
+    },
+    {
+      "age": 4,
+      "population": 308414,
+      "wealthGrowth2023v2004": 143.5172882080078,
+      "wealthGrowth2023v2014": 44.64125442504883,
+      "wealthGrowth2014v2004": 68.3594970703125
+    },
+    {
+      "age": 5,
+      "population": 285161,
+      "wealthGrowth2023v2004": 130.1174468994141,
+      "wealthGrowth2023v2014": 36.99108123779297,
+      "wealthGrowth2014v2004": 67.9798812866211
+    },
+    {
+      "age": 6,
+      "population": 269850,
+      "wealthGrowth2023v2004": 124.3957138061523,
+      "wealthGrowth2023v2014": 49.0047492980957,
+      "wealthGrowth2014v2004": 50.59635162353516
+    },
+    {
+      "age": 7,
+      "population": 326193,
+      "wealthGrowth2023v2004": 113.2300033569336,
+      "wealthGrowth2023v2014": 31.92080688476563,
+      "wealthGrowth2014v2004": 61.63485336303711
+    },
+    {
+      "age": 8,
+      "population": 325593,
+      "wealthGrowth2023v2004": 187.3289642333984,
+      "wealthGrowth2023v2014": 78.73410034179688,
+      "wealthGrowth2014v2004": 60.75777816772461
+    },
+    {
+      "age": 9,
+      "population": 327703,
+      "wealthGrowth2023v2004": 159.2584381103516,
+      "wealthGrowth2023v2014": 41.38420867919922,
+      "wealthGrowth2014v2004": 83.37157440185547
+    },
+    {
+      "age": 10,
+      "population": 325544,
+      "wealthGrowth2023v2004": 117.8360595703125,
+      "wealthGrowth2023v2014": 32.22167587280273,
+      "wealthGrowth2014v2004": 64.75064086914062
+    },
+    {
+      "age": 11,
+      "population": 329511,
+      "wealthGrowth2023v2004": 120.2473068237305,
+      "wealthGrowth2023v2014": 30.89205360412598,
+      "wealthGrowth2014v2004": 68.26637268066406
+    },
+    {
+      "age": 12,
+      "population": 323083,
+      "wealthGrowth2023v2004": 148.2481384277344,
+      "wealthGrowth2023v2014": 43.40474319458008,
+      "wealthGrowth2014v2004": 73.1101303100586
+    },
+    {
+      "age": 13,
+      "population": 321349,
+      "wealthGrowth2023v2004": 184.1391448974609,
+      "wealthGrowth2023v2014": 60.44141006469727,
+      "wealthGrowth2014v2004": 77.098388671875
+    },
+    {
+      "age": 14,
+      "population": 337747,
+      "wealthGrowth2023v2004": 145.8397979736328,
+      "wealthGrowth2023v2014": 45.55936813354492,
+      "wealthGrowth2014v2004": 68.89315032958984
+    },
+    {
+      "age": 15,
+      "population": 313369,
+      "wealthGrowth2023v2004": 127.398811340332,
+      "wealthGrowth2023v2014": 39.10739135742188,
+      "wealthGrowth2014v2004": 63.469970703125
+    },
+    {
+      "age": 16,
+      "population": 344193,
+      "wealthGrowth2023v2004": 201.35205078125,
+      "wealthGrowth2023v2014": 72.83844757080078,
+      "wealthGrowth2014v2004": 74.35475158691406
+    },
+    {
+      "age": 17,
+      "population": 312400,
+      "wealthGrowth2023v2004": 99.58387756347656,
+      "wealthGrowth2023v2014": 28.83004760742188,
+      "wealthGrowth2014v2004": 54.92028427124023
+    },
+    {
+      "age": 18,
+      "population": 305039,
+      "wealthGrowth2023v2004": 158.7051849365234,
+      "wealthGrowth2023v2014": 43.21004104614258,
+      "wealthGrowth2014v2004": 80.64738464355469
+    },
+    {
+      "age": 19,
+      "population": 343072,
+      "wealthGrowth2023v2004": 187.3854675292969,
+      "wealthGrowth2023v2014": 87.39713287353516,
+      "wealthGrowth2014v2004": 53.35638809204102
+    },
+    {
+      "age": 20,
+      "population": 369562,
+      "wealthGrowth2023v2004": 109.9913635253906,
+      "wealthGrowth2023v2014": 32.52116394042969,
+      "wealthGrowth2014v2004": 58.45873641967773
+    },
+    {
+      "age": 21,
+      "population": 380722,
+      "wealthGrowth2023v2004": 80.51448822021484,
+      "wealthGrowth2023v2014": 25.27819442749023,
+      "wealthGrowth2014v2004": 44.09091186523438
+    },
+    {
+      "age": 22,
+      "population": 401621,
+      "wealthGrowth2023v2004": 72.0811538696289,
+      "wealthGrowth2023v2014": 25.97163963317871,
+      "wealthGrowth2014v2004": 36.60308837890625
+    },
+    {
+      "age": 23,
+      "population": 410634,
+      "wealthGrowth2023v2004": 57.35721969604492,
+      "wealthGrowth2023v2014": 17.77589797973633,
+      "wealthGrowth2014v2004": 33.60731887817383
+    },
+    {
+      "age": 24,
+      "population": 404301,
+      "wealthGrowth2023v2004": 47.77524948120117,
+      "wealthGrowth2023v2014": 12.96667957305908,
+      "wealthGrowth2014v2004": 30.81312942504883
+    },
+    {
+      "age": 25,
+      "population": 411287,
+      "wealthGrowth2023v2004": 41.83849716186523,
+      "wealthGrowth2023v2014": 16.24847030639648,
+      "wealthGrowth2014v2004": 22.01321411132813
+    },
+    {
+      "age": 26,
+      "population": 399127,
+      "wealthGrowth2023v2004": 39.20553970336914,
+      "wealthGrowth2023v2014": 12.69879722595215,
+      "wealthGrowth2014v2004": 23.51998710632324
+    },
+    {
+      "age": 27,
+      "population": 378926,
+      "wealthGrowth2023v2004": 35.22549819946289,
+      "wealthGrowth2023v2014": 13.97048377990723,
+      "wealthGrowth2014v2004": 18.64957618713379
+    },
+    {
+      "age": 28,
+      "population": 410172,
+      "wealthGrowth2023v2004": 25.64529991149902,
+      "wealthGrowth2023v2014": 12.53633880615234,
+      "wealthGrowth2014v2004": 11.64864826202393
+    },
+    {
+      "age": 29,
+      "population": 354697,
+      "wealthGrowth2023v2004": 28.64630508422852,
+      "wealthGrowth2023v2014": 13.57387924194336,
+      "wealthGrowth2014v2004": 13.27103233337402
+    },
+    {
+      "age": 30,
+      "population": 348786,
+      "wealthGrowth2023v2004": 19.73584938049316,
+      "wealthGrowth2023v2014": 11.52217769622803,
+      "wealthGrowth2014v2004": 7.365056991577148
+    },
+    {
+      "age": 31,
+      "population": 348540,
+      "wealthGrowth2023v2004": 22.36324691772461,
+      "wealthGrowth2023v2014": 9.539071083068848,
+      "wealthGrowth2014v2004": 11.70739841461182
+    },
+    {
+      "age": 32,
+      "population": 348576,
+      "wealthGrowth2023v2004": 19.87847137451172,
+      "wealthGrowth2023v2014": 13.03368186950684,
+      "wealthGrowth2014v2004": 6.05553150177002
+    },
+    {
+      "age": 33,
+      "population": 359075,
+      "wealthGrowth2023v2004": 20.20891380310059,
+      "wealthGrowth2023v2014": 13.3011646270752,
+      "wealthGrowth2014v2004": 6.096804141998291
+    },
+    {
+      "age": 34,
+      "population": 369252,
+      "wealthGrowth2023v2004": 16.71755218505859,
+      "wealthGrowth2023v2014": 12.55709075927734,
+      "wealthGrowth2014v2004": 3.69631290435791
+    },
+    {
+      "age": 35,
+      "population": 371018,
+      "wealthGrowth2023v2004": 17.3834056854248,
+      "wealthGrowth2023v2014": 13.7993688583374,
+      "wealthGrowth2014v2004": 3.149434804916382
+    },
+    {
+      "age": 36,
+      "population": 370711,
+      "wealthGrowth2023v2004": 14.4944314956665,
+      "wealthGrowth2023v2014": 10.41711235046387,
+      "wealthGrowth2014v2004": 3.692651987075806
+    },
+    {
+      "age": 37,
+      "population": 353365,
+      "wealthGrowth2023v2004": 16.38892555236816,
+      "wealthGrowth2023v2014": 10.97378921508789,
+      "wealthGrowth2014v2004": 4.879653453826904
+    },
+    {
+      "age": 38,
+      "population": 379447,
+      "wealthGrowth2023v2004": 11.43100547790527,
+      "wealthGrowth2023v2014": -0.3700500726699829,
+      "wealthGrowth2014v2004": 11.84488773345947
+    },
+    {
+      "age": 39,
+      "population": 375575,
+      "wealthGrowth2023v2004": 10.11217784881592,
+      "wealthGrowth2023v2014": 1.899249792098999,
+      "wealthGrowth2014v2004": 8.05985164642334
+    },
+    {
+      "age": 40,
+      "population": 382572,
+      "wealthGrowth2023v2004": 9.246513366699219,
+      "wealthGrowth2023v2014": -5.820737361907959,
+      "wealthGrowth2014v2004": 15.99848079681396
+    },
+    {
+      "age": 41,
+      "population": 388897,
+      "wealthGrowth2023v2004": 7.941395282745361,
+      "wealthGrowth2023v2014": -2.601471185684204,
+      "wealthGrowth2014v2004": 10.82446193695068
+    },
+    {
+      "age": 42,
+      "population": 382960,
+      "wealthGrowth2023v2004": 10.45527267456055,
+      "wealthGrowth2023v2014": -4.23356819152832,
+      "wealthGrowth2014v2004": 15.33819484710693
+    },
+    {
+      "age": 43,
+      "population": 378096,
+      "wealthGrowth2023v2004": 6.138853549957275,
+      "wealthGrowth2023v2014": -6.234575748443604,
+      "wealthGrowth2014v2004": 13.19615364074707
+    },
+    {
+      "age": 44,
+      "population": 374876,
+      "wealthGrowth2023v2004": 9.317659378051758,
+      "wealthGrowth2023v2014": -4.818870067596436,
+      "wealthGrowth2014v2004": 14.85223960876465
+    },
+    {
+      "age": 45,
+      "population": 371945,
+      "wealthGrowth2023v2004": 9.899460792541504,
+      "wealthGrowth2023v2014": -5.53822660446167,
+      "wealthGrowth2014v2004": 16.34278869628906
+    },
+    {
+      "age": 46,
+      "population": 360815,
+      "wealthGrowth2023v2004": 11.19201183319092,
+      "wealthGrowth2023v2014": -5.738146781921387,
+      "wealthGrowth2014v2004": 17.96077537536621
+    },
+    {
+      "age": 47,
+      "population": 342947,
+      "wealthGrowth2023v2004": 18.91432762145996,
+      "wealthGrowth2023v2014": 0.5827495455741882,
+      "wealthGrowth2014v2004": 18.22537040710449
+    },
+    {
+      "age": 48,
+      "population": 354875,
+      "wealthGrowth2023v2004": 17.92222785949707,
+      "wealthGrowth2023v2014": -0.3294963836669922,
+      "wealthGrowth2014v2004": 18.31206130981445
+    },
+    {
+      "age": 49,
+      "population": 346926,
+      "wealthGrowth2023v2004": 24.35759544372559,
+      "wealthGrowth2023v2014": 3.061661720275879,
+      "wealthGrowth2014v2004": 20.66329383850098
+    },
+    {
+      "age": 50,
+      "population": 328878,
+      "wealthGrowth2023v2004": 20.15994071960449,
+      "wealthGrowth2023v2014": 1.422467708587646,
+      "wealthGrowth2014v2004": 18.47467613220215
+    },
+    {
+      "age": 51,
+      "population": 316976,
+      "wealthGrowth2023v2004": 24.93727874755859,
+      "wealthGrowth2023v2014": 4.454753398895264,
+      "wealthGrowth2014v2004": 19.6089916229248
+    },
+    {
+      "age": 52,
+      "population": 310437,
+      "wealthGrowth2023v2004": 27.06469345092773,
+      "wealthGrowth2023v2014": 6.103401184082031,
+      "wealthGrowth2014v2004": 19.75553321838379
+    },
+    {
+      "age": 53,
+      "population": 314613,
+      "wealthGrowth2023v2004": 26.34600067138672,
+      "wealthGrowth2023v2014": 2.856264114379883,
+      "wealthGrowth2014v2004": 22.83743858337402
+    },
+    {
+      "age": 54,
+      "population": 265485,
+      "wealthGrowth2023v2004": 25.12522888183594,
+      "wealthGrowth2023v2014": 4.666195392608643,
+      "wealthGrowth2014v2004": 19.54693603515625
+    },
+    {
+      "age": 55,
+      "population": 246921,
+      "wealthGrowth2023v2004": 32.08127593994141,
+      "wealthGrowth2023v2014": 6.926164627075195,
+      "wealthGrowth2014v2004": 23.52568244934082
+    },
+    {
+      "age": 56,
+      "population": 216930,
+      "wealthGrowth2023v2004": 31.11870956420898,
+      "wealthGrowth2023v2014": 4.764309883117676,
+      "wealthGrowth2014v2004": 25.1558952331543
+    },
+    {
+      "age": 57,
+      "population": 190810,
+      "wealthGrowth2023v2004": 31.92695236206055,
+      "wealthGrowth2023v2014": 6.451192855834961,
+      "wealthGrowth2014v2004": 23.93186950683594
+    },
+    {
+      "age": 58,
+      "population": 154755,
+      "wealthGrowth2023v2004": 36.9932746887207,
+      "wealthGrowth2023v2014": 3.484267473220825,
+      "wealthGrowth2014v2004": 32.38077163696289
+    },
+    {
+      "age": 59,
+      "population": 138784,
+      "wealthGrowth2023v2004": 35.48088836669922,
+      "wealthGrowth2023v2014": 7.110342979431152,
+      "wealthGrowth2014v2004": 26.48721313476563
+    },
+    {
+      "age": 60,
+      "population": 161778,
+      "wealthGrowth2023v2004": 38.82456588745117,
+      "wealthGrowth2023v2014": 7.01267671585083,
+      "wealthGrowth2014v2004": 29.72721672058105
+    },
+    {
+      "age": 61,
+      "population": 164153,
+      "wealthGrowth2023v2004": 36.16627502441406,
+      "wealthGrowth2023v2014": 5.590018272399902,
+      "wealthGrowth2014v2004": 28.9575252532959
+    },
+    {
+      "age": 62,
+      "population": 160417,
+      "wealthGrowth2023v2004": 44.13513565063477,
+      "wealthGrowth2023v2014": 9.11270523071289,
+      "wealthGrowth2014v2004": 32.09748077392578
+    },
+    {
+      "age": 63,
+      "population": 161293,
+      "wealthGrowth2023v2004": 45.75703811645508,
+      "wealthGrowth2023v2014": 9.222723007202148,
+      "wealthGrowth2014v2004": 33.44937133789063
+    },
+    {
+      "age": 64,
+      "population": 159711,
+      "wealthGrowth2023v2004": 45.25677108764648,
+      "wealthGrowth2023v2014": 3.880093336105347,
+      "wealthGrowth2014v2004": 39.8311882019043
+    },
+    {
+      "age": 65,
+      "population": 151286,
+      "wealthGrowth2023v2004": 52.51933670043945,
+      "wealthGrowth2023v2014": 8.264932632446289,
+      "wealthGrowth2014v2004": 40.87602996826172
+    },
+    {
+      "age": 66,
+      "population": 140561,
+      "wealthGrowth2023v2004": 56.5051155090332,
+      "wealthGrowth2023v2014": 8.000405311584473,
+      "wealthGrowth2014v2004": 44.91159820556641
+    },
+    {
+      "age": 67,
+      "population": 137576,
+      "wealthGrowth2023v2004": 59.70494079589844,
+      "wealthGrowth2023v2014": 9.511119842529297,
+      "wealthGrowth2014v2004": 45.83445358276367
+    },
+    {
+      "age": 68,
+      "population": 128013,
+      "wealthGrowth2023v2004": 57.68566513061523,
+      "wealthGrowth2023v2014": 12.52214241027832,
+      "wealthGrowth2014v2004": 40.13745498657227
+    },
+    {
+      "age": 69,
+      "population": 126051,
+      "wealthGrowth2023v2004": 59.94715118408203,
+      "wealthGrowth2023v2014": 12.19580841064453,
+      "wealthGrowth2014v2004": 42.56071853637695
+    },
+    {
+      "age": 70,
+      "population": 120577,
+      "wealthGrowth2023v2004": 63.6810188293457,
+      "wealthGrowth2023v2014": 13.24547863006592,
+      "wealthGrowth2014v2004": 44.53647232055664
+    },
+    {
+      "age": 71,
+      "population": 114260,
+      "wealthGrowth2023v2004": 65.87847900390625,
+      "wealthGrowth2023v2014": 10.49342918395996,
+      "wealthGrowth2014v2004": 50.12519836425781
+    },
+    {
+      "age": 72,
+      "population": 112385,
+      "wealthGrowth2023v2004": 76.38678741455078,
+      "wealthGrowth2023v2014": 12.83269691467285,
+      "wealthGrowth2014v2004": 56.32595062255859
+    },
+    {
+      "age": 73,
+      "population": 112840,
+      "wealthGrowth2023v2004": 93.24262237548828,
+      "wealthGrowth2023v2014": 21.99009895324707,
+      "wealthGrowth2014v2004": 58.40845108032227
+    },
+    {
+      "age": 74,
+      "population": 109967,
+      "wealthGrowth2023v2004": 90.81291198730469,
+      "wealthGrowth2023v2014": 16.66948890686035,
+      "wealthGrowth2014v2004": 63.54996490478516
+    },
+    {
+      "age": 75,
+      "population": 102676,
+      "wealthGrowth2023v2004": 96.46974182128906,
+      "wealthGrowth2023v2014": 19.55349922180176,
+      "wealthGrowth2014v2004": 64.33625030517578
+    },
+    {
+      "age": 76,
+      "population": 96184,
+      "wealthGrowth2023v2004": 118.1189498901367,
+      "wealthGrowth2023v2014": 30.87514305114746,
+      "wealthGrowth2014v2004": 66.66185760498047
+    },
+    {
+      "age": 77,
+      "population": 87478,
+      "wealthGrowth2023v2004": 111.2325820922852,
+      "wealthGrowth2023v2014": 21.41691398620605,
+      "wealthGrowth2014v2004": 73.97294616699219
+    },
+    {
+      "age": 78,
+      "population": 81186,
+      "wealthGrowth2023v2004": 118.8523941040039,
+      "wealthGrowth2023v2014": 21.30173873901367,
+      "wealthGrowth2014v2004": 80.41983032226562
+    },
+    {
+      "age": 79,
+      "population": 71693,
+      "wealthGrowth2023v2004": 117.9107513427734,
+      "wealthGrowth2023v2014": 20.70076370239258,
+      "wealthGrowth2014v2004": 80.53800964355469
+    },
+    {
+      "age": 80,
+      "population": 60289,
+      "wealthGrowth2023v2004": 137.2665252685547,
+      "wealthGrowth2023v2014": 28.26386260986328,
+      "wealthGrowth2014v2004": 84.98314666748047
+    }
+  ]
+}
