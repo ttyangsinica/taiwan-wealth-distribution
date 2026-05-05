@@ -75,19 +75,36 @@ function initHero(data) {
   });
 }
 
-function initTopShares(data) {
-  chart("topShareChart", {
+function initConcentration(data) {
+  chart("top10ShareChart", {
+    type: "line",
+    data: {
+      labels: yearsOf(data.topShares),
+      datasets: [{ label: topLabels.top10, data: topSeries(data, "top10"), borderColor: colors.navy, backgroundColor: colors.navy, pointRadius: 2, tension: 0.25 }],
+    },
+    options: { plugins: { legend: { display: false }, tooltip: { callbacks: { label: (ctx) => formatPct(ctx.parsed.y) } } }, scales: { y: { ticks: { callback: (v) => `${v}%` } } } },
+  });
+
+  chart("topTailShareChart", {
     type: "line",
     data: {
       labels: yearsOf(data.topShares),
       datasets: [
-        ["top10", colors.navy],
         ["top1", colors.teal],
         ["top01", colors.wine],
         ["top001", colors.gold],
       ].map(([group, color]) => ({ label: topLabels[group], data: topSeries(data, group), borderColor: color, backgroundColor: color, pointRadius: 2, tension: 0.25 })),
     },
     options: { plugins: { tooltip: { callbacks: { label: (ctx) => `${ctx.dataset.label}: ${formatPct(ctx.parsed.y)}` } } }, scales: { y: { ticks: { callback: (v) => `${v}%` } } } },
+  });
+
+  chart("giniChart", {
+    type: "line",
+    data: {
+      labels: data.gini.map((d) => d.year),
+      datasets: [{ label: "整體吉尼係數", data: data.gini.map((d) => d.gini), borderColor: colors.wine, backgroundColor: colors.wine, pointRadius: 2, borderWidth: 3, tension: 0.25 }],
+    },
+    options: { plugins: { legend: { display: false }, tooltip: { callbacks: { label: (ctx) => formatNumber(ctx.parsed.y, 3) } } }, scales: { y: { min: 0.78, max: 0.88 } } },
   });
 }
 
@@ -97,14 +114,14 @@ function initGiniContribution(data) {
     data: {
       labels: data.gini.map((d) => d.year),
       datasets: [
-        ["整體吉尼", "gini", colors.wine, 3],
-        ["房地產貢獻", "realEstate", colors.navy, 1],
-        ["上市股票貢獻", "listedStocks", colors.teal, 1],
-        ["存款貢獻", "deposits", colors.gold, 1],
-        ["間接持股貢獻", "indirectStocks", colors.green, 1],
-      ].map(([label, key, color, width]) => ({ label, data: data.gini.map((d) => d[key]), borderColor: color, backgroundColor: color, pointRadius: 1, borderWidth: width, tension: 0.25 })),
+        ["房地產貢獻", "realEstate", colors.navy],
+        ["上市股票貢獻", "listedStocks", colors.teal],
+        ["存款貢獻", "deposits", colors.gold],
+        ["負債貢獻", "debt", colors.gray],
+        ["間接持股貢獻", "indirectStocks", colors.green],
+      ].map(([label, key, color]) => ({ label, data: data.gini.map((d) => d[key]), borderColor: color, backgroundColor: color, pointRadius: 1, tension: 0.25 })),
     },
-    options: { plugins: { tooltip: { callbacks: { label: (ctx) => `${ctx.dataset.label}: ${formatNumber(ctx.parsed.y, 3)}` } } }, scales: { y: { min: 0, max: 0.9 } } },
+    options: { plugins: { tooltip: { callbacks: { label: (ctx) => `${ctx.dataset.label}: ${formatNumber(ctx.parsed.y, 3)}` } } }, scales: { y: { min: -0.03, max: 0.75 } } },
   });
 }
 
@@ -180,7 +197,7 @@ async function boot() {
   initMeta(data);
   if (page === "home") initHero(data);
   if (page === "concentration") {
-    initTopShares(data);
+    initConcentration(data);
     initGiniContribution(data);
   }
   if (page === "composition") initAssets(data);
